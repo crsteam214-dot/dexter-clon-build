@@ -1,0 +1,8 @@
+version: 3.5.7
+files:
+  - url: Dexter-Windows-3.5.7-Setup.exe
+    sha512: IwQdM5J/ioj5PcvFqvecmv2lVm42KIVwO6i4t81A730RSS107ydCAVH5hmk8RTvV17wkd1U2TcL+A2iV4N+dXA==
+    size: 115700488
+path: Dexter-Windows-3.5.7-Setup.exe
+sha512: IwQdM5J/ioj5PcvFqvecmv2lVm42KIVwO6i4t81A730RSS107ydCAVH5hmk8RTvV17wkd1U2TcL+A2iV4N+dXA==
+releaseDate: '2026-12-09T08:43:58.041Z'
