@@ -1,0 +1,2827 @@
+{
+ "generado_por": "tools/build.py",
+ "resumen": {
+  "total": 308,
+  "por_implementacion": {
+   "501_sin_clave": 6,
+   "externo_501": 14,
+   "no_http": 4,
+   "persistido": 158,
+   "real_local": 126
+  },
+  "por_grupo": {
+   "backend": 282,
+   "clerk": 7,
+   "realtime": 3,
+   "telemetria": 4,
+   "updater": 5,
+   "widgets": 7
+  },
+  "por_estado": {
+   "inferido": 143,
+   "observado": 165
+  },
+  "local_http": 290
+ },
+ "endpoints": [
+  {
+   "id": "B01",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/me",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B02",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/user/twitch-scope-prompt",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B03",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/user/onboarding-complete",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B04",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/user/onboarding-progress",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B05",
+   "grupo": "backend",
+   "metodo": "PATCH",
+   "ruta": "/user/onboarding-progress",
+   "estado": "observado",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B06",
+   "grupo": "backend",
+   "metodo": "PATCH",
+   "ruta": "/user/onboarding-state",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B07",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/integrations",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B08",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/integrations/settings",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B09",
+   "grupo": "backend",
+   "metodo": "PATCH",
+   "ruta": "/integrations/{id}",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B10",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/integrations/{id}/connect",
+   "estado": "observado",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B11",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/integrations/{id}/disconnect",
+   "estado": "observado",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B12",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/gmail/drafts/{id}",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B13",
+   "grupo": "backend",
+   "metodo": "PATCH",
+   "ruta": "/gmail/drafts/{id}",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B14",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/gmail/drafts/{id}/send",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B15",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/gmail/drafts/{id}/discard",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B16",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/templates",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B17",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/templates",
+   "estado": "observado",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B18",
+   "grupo": "backend",
+   "metodo": "PATCH",
+   "ruta": "/templates/{id}",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B19",
+   "grupo": "backend",
+   "metodo": "DELETE",
+   "ruta": "/templates/{id}",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B20",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/music/playlists",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B21",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/music/playlists",
+   "estado": "observado",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B22",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/music/playlists/{id}",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B23",
+   "grupo": "backend",
+   "metodo": "PATCH",
+   "ruta": "/music/playlists/{id}",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B24",
+   "grupo": "backend",
+   "metodo": "DELETE",
+   "ruta": "/music/playlists/{id}",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B25",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/music/playlists/{id}/tracks",
+   "estado": "observado",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B26",
+   "grupo": "backend",
+   "metodo": "PUT",
+   "ruta": "/music/playlists/{id}/order",
+   "estado": "observado",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B27",
+   "grupo": "backend",
+   "metodo": "DELETE",
+   "ruta": "/music/playlists/{id}/tracks/{trackId}",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B28",
+   "grupo": "backend",
+   "metodo": "PATCH",
+   "ruta": "/music/playlists/{id}/tracks/{trackId}",
+   "estado": "observado",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B29",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/music/tracks/{id}/resolve",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B30",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/music/tracks/search",
+   "estado": "observado",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B31",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/music/import/youtube",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B32",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/music/import/screenshots",
+   "estado": "observado",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B33",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/analytics/channel?from={from}&to={to}&platform={platform}",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B34",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/analytics/recent-streams?limit={limit}&from={from}&to={to}&platform={platform}",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B35",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/analytics/stream/{id}",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B36",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/analytics/streams/{id}/rerun",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B37",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/moderation/config",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B38",
+   "grupo": "backend",
+   "metodo": "PATCH",
+   "ruta": "/moderation/config",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B39",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/moderation/blacklist",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B40",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/moderation/blacklist/add",
+   "estado": "observado",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B41",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/moderation/blacklist/add-many",
+   "estado": "observado",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B42",
+   "grupo": "backend",
+   "metodo": "DELETE",
+   "ruta": "/moderation/blacklist/delete/{id}",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B43",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/moderation/ai-rules",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B44",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/moderation/ai-rules/add",
+   "estado": "observado",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B45",
+   "grupo": "backend",
+   "metodo": "PATCH",
+   "ruta": "/moderation/ai-rules/{id}",
+   "estado": "observado",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B46",
+   "grupo": "backend",
+   "metodo": "DELETE",
+   "ruta": "/moderation/ai-rules/delete/{id}",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B47",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/chat-assist",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B48",
+   "grupo": "backend",
+   "metodo": "PATCH",
+   "ruta": "/chat-assist/{id}",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B49",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/chat-assist/events",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B50",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/chat-assist/events",
+   "estado": "observado",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B51",
+   "grupo": "backend",
+   "metodo": "PATCH",
+   "ruta": "/chat-assist/events/{id}",
+   "estado": "observado",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B52",
+   "grupo": "backend",
+   "metodo": "DELETE",
+   "ruta": "/chat-assist/events/{id}",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B53",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/chat-assist/control",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B54",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/chat-assist/speech/{id}/claim",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B55",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/chat-assist/speech/{id}/ack",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B56",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/chat-assist/speech/release",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B57",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/stream-health/snapshot",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B58",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/orchestrator/interpret",
+   "estado": "observado",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B59",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/orchestrator/transcript-turn",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B60",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/orchestrator/jobs/{jobId}",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B61",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/orchestrator/websearch-job/{id}",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B62",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/orchestrator/obs-exec-report",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B63",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/orchestrator/youtube-exec-report",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B64",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/orchestrator/desktop-exec-report",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B65",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/orchestrator/realtime-context/assistant-settings",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B66",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/orchestrator/realtime-context/streamer-profile",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B67",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/orchestrator/realtime-context/community-profile",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B68",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/orchestrator/realtime-context/user-profile",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B69",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/orchestrator/realtime-context/short-term",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B70",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/orchestrator/realtime-context/dexter-context",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B71",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/orchestrator/realtime-context/execution-history",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B72",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/orchestrator/realtime-context/feature-discovery",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B73",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/orchestrator/realtime-context/stream-manager",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B74",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/desktop/apps-snapshot",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B75",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/desktop/obs-status",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B76",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/desktop/obs-summary",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B77",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/desktop/ui-updates",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B78",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/auth/twitch/login-url",
+   "estado": "inferido",
+   "implementacion": "501_sin_clave",
+   "local": true
+  },
+  {
+   "id": "B79",
+   "grupo": "backend",
+   "metodo": "DELETE",
+   "ruta": "/auth/twitch/disconnect",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B80",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/auth/kick/login-url",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B81",
+   "grupo": "backend",
+   "metodo": "DELETE",
+   "ruta": "/auth/kick/disconnect",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B82",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/telegram/status",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B83",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/telegram/connect",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B84",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/telegram/disconnect",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B85",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/discord/status?refresh=1",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B86",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/discord/oauth/start",
+   "estado": "inferido",
+   "implementacion": "501_sin_clave",
+   "local": true
+  },
+  {
+   "id": "B87",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/discord/channels?guild_id={guildId}",
+   "estado": "observado",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B88",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/discord/disconnect",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B89",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/access/status",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B90",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/events/ticket",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B91",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/events?ticket={ticket}",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B92",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/execute/step",
+   "estado": "observado",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B93",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/execute/music/resolve",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B94",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/execute/report",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B95",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/execute/tool-log",
+   "estado": "observado",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B96",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/dexter-chat/messages",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B97",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/dexter-chat/voice-turn",
+   "estado": "inferido",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B98",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/dexter-chat/voice-turn/usage",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B99",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/dexter-chat/answers",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B100",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/dexter-chat/runs/{id}/cancel",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B101",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/dexter-chat/desktop-requests/pending",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B102",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/dexter-chat/desktop-requests/{id}/claim",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B103",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/dexter-chat/desktop-requests/{id}/result",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B104",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/dexter-chat/lines",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B105",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/dexter-chat/notifications/{id}/show",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B106",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/dexter-chat/leo/{id}/show",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B107",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/dexter-chat/unprompted",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B108",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/dexter-chat/transcribe",
+   "estado": "inferido",
+   "implementacion": "501_sin_clave",
+   "local": true
+  },
+  {
+   "id": "B109",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/realtime/client-secret?purpose={purpose}",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B110",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/realtime/usage",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B111",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/vision/screen",
+   "estado": "inferido",
+   "implementacion": "501_sin_clave",
+   "local": true
+  },
+  {
+   "id": "B112",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/stream-manager/prep",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B113",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/stream-manager/scan",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B114",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/stream-manager/state",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B115",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/stream-manager/intro",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B116",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/stream-manager/moment",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B117",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/stream-manager/moment/heard",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B118",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/stream-manager/went-live",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B119",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/stream-manager/setup-snapshot",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B120",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/stream-manager/did",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B121",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/stream-manager/{path}",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B122",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/stream-panel/channel",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B123",
+   "grupo": "backend",
+   "metodo": "PATCH",
+   "ruta": "/stream-panel/channel",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B124",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/stream-panel/categories?query={query}",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B125",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/stream-panel/automations",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B126",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/stream-panel/log?limit={limit}&since={since}",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B127",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/stream-panel/lease",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B128",
+   "grupo": "backend",
+   "metodo": "DELETE",
+   "ruta": "/stream-panel/lease",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B129",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/stream-panel/chat/recent?limit={limit}",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B130",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/stream-panel/vision/recent?limit={limit}",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B131",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/stream-panel/chat/send",
+   "estado": "observado",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B132",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/stream-panel/chat-stats?platform={platform}",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B133",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/stream-panel/stream-stats",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B134",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/twitch/chat/send",
+   "estado": "observado",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B135",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/giveaways/state",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B136",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/giveaways/start",
+   "estado": "observado",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B137",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/giveaways/stop",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B138",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/giveaways/reroll",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B139",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/polls/state",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B140",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/polls/start",
+   "estado": "observado",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B141",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/polls/stop",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B142",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/reminders",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B143",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/reminders",
+   "estado": "observado",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B144",
+   "grupo": "backend",
+   "metodo": "DELETE",
+   "ruta": "/reminders/{id}",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B145",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/notifications?unread={unread}&limit={limit}",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B146",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/notifications/{id}/read",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B147",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/notifications/read-all",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B148",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/notifications/{id}/dismiss",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B149",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/notifications/dismiss-all",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B150",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/notifications/preferences",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B151",
+   "grupo": "backend",
+   "metodo": "PUT",
+   "ruta": "/notifications/preferences/{id}",
+   "estado": "observado",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B152",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/timers/all",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B153",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/timers/create",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B154",
+   "grupo": "backend",
+   "metodo": "PATCH",
+   "ruta": "/timers/update/{id}",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B155",
+   "grupo": "backend",
+   "metodo": "DELETE",
+   "ruta": "/timers/delete/{id}",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B156",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/scheduled-actions",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B157",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/scheduled-actions",
+   "estado": "observado",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B158",
+   "grupo": "backend",
+   "metodo": "DELETE",
+   "ruta": "/scheduled-actions/{id}",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B159",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/scheduled-actions/claimable",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B160",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/scheduled-actions/{id}/claim",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B161",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/scheduled-actions/{id}/result",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B162",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/workflows",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B163",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/workflows",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B164",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/workflows/{id}",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B165",
+   "grupo": "backend",
+   "metodo": "PUT",
+   "ruta": "/workflows/{id}",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B166",
+   "grupo": "backend",
+   "metodo": "DELETE",
+   "ruta": "/workflows/{id}",
+   "estado": "observado",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B167",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/workflows/{id}/duplicate",
+   "estado": "observado",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B168",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/workflows/draft",
+   "estado": "observado",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B169",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/workflows/capabilities",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B170",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/workflows/runs",
+   "estado": "observado",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B171",
+   "grupo": "backend",
+   "metodo": "PATCH",
+   "ruta": "/workflows/runs/{id}",
+   "estado": "observado",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B172",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/assistant-settings",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B173",
+   "grupo": "backend",
+   "metodo": "PATCH",
+   "ruta": "/assistant-settings",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B174",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/assistant-chat/summarize",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B175",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/diagnostics/report",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B176",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/diagnostics/upload",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B177",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/wakeword/samples",
+   "estado": "observado",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B178",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/screen-watch{query}",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B179",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/game/shoot-dexter/board?difficulty={difficulty}",
+   "estado": "observado",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B180",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/game/shoot-dexter/runs",
+   "estado": "observado",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B181",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/game/shoot-dexter/scores",
+   "estado": "observado",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B182",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/founding/me",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B183",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/founding/discord/start",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B184",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/founding/discord/typed",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B185",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/founding/welcome-seen",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B186",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/feedback/checkin",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B187",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/feedback/checkin/heard",
+   "estado": "observado",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B188",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/feedback/survey",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B189",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/feedback/survey",
+   "estado": "observado",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B190",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/rewards?name={name}",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B191",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/rewards/code",
+   "estado": "observado",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B192",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/rewards/{id}/choose",
+   "estado": "observado",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B193",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/rewards/chat",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B194",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/rewards/status",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B195",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/rewards/seen",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B196",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/billing/me?fresh={fresh}",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B197",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/billing/checkout",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B198",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/billing/portal",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B199",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/billing/change-preview?plan={plan}&interval={interval}",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B200",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/billing/change-plan",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B201",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/billing/start-now",
+   "estado": "inferido",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B202",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/billing/cancel",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B203",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/billing/credits",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B204",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/billing/resume",
+   "estado": "inferido",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B205",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/billing/events",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B206",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/billing/offers/{id}/seen",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B207",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/billing/offers/{id}/close",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B208",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/billing/offers/{id}/claim",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B209",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/agent/frontend-report",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B210",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/greeting/compose",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B211",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/greeting/spoke",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B212",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/proactive/desktop-snapshot",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B213",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/proactive/spoke",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B214",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/streams/active",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B215",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/beta-migration/status",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B216",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/beta-migration/start",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B217",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/commands",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B218",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/commands",
+   "estado": "observado",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B219",
+   "grupo": "backend",
+   "metodo": "PATCH",
+   "ruta": "/commands/{id}",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B220",
+   "grupo": "backend",
+   "metodo": "DELETE",
+   "ruta": "/commands/{id}",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B221",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/commands/placeholders",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B222",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/widgets",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B223",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/widgets",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B224",
+   "grupo": "backend",
+   "metodo": "PATCH",
+   "ruta": "/widgets/{id}",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B225",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/widgets/{id}/rotate-token",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B226",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/notes?{filtros}",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B227",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/notes/{id}",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B228",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/notes",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B229",
+   "grupo": "backend",
+   "metodo": "PATCH",
+   "ruta": "/notes/{id}",
+   "estado": "observado",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B230",
+   "grupo": "backend",
+   "metodo": "DELETE",
+   "ruta": "/notes/{id}",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B231",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/tasks?{filtros}",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B232",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/designer/sessions",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B233",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/designer/sessions",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B234",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/designer/sessions/{id}",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B235",
+   "grupo": "backend",
+   "metodo": "PATCH",
+   "ruta": "/designer/sessions/{id}",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B236",
+   "grupo": "backend",
+   "metodo": "DELETE",
+   "ruta": "/designer/sessions/{id}",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B237",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/designer/sessions/{id}/items?after={after}&limit={limit}",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B238",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/designer/sessions/{id}/messages",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B239",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/designer/sessions/{id}/answers",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B240",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/designer/sessions/{id}/notes",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B241",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/designer/runs/{id}/cancel",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B242",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/designer/runs/{id}/continue",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B243",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/designer/brand-kit",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B244",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/designer/templates",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B245",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/designer/templates/{id}/add",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B246",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/designer/templates/{id}/preview",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B247",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/designer/assets",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B248",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/designer/elements",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B249",
+   "grupo": "backend",
+   "metodo": "DELETE",
+   "ruta": "/designer/elements/{id}",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B250",
+   "grupo": "backend",
+   "metodo": "PATCH",
+   "ruta": "/designer/elements/{id}/settings",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B251",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/designer/elements/{id}/test-event",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B252",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/designer/elements/gone",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B253",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/designer/library",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B254",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/designer/legacy",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B255",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/designer/legacy/{id}/replace",
+   "estado": "observado",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B256",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/designer/widgets",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B257",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/designer/widgets/{id}",
+   "estado": "observado",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B258",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/designer/widgets/{id}/actions",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B259",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/designer/activity?reports={reports}",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B260",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/designer/desktop-requests/pending",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B261",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/designer/desktop-requests/{id}/claim",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B262",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/designer/desktop-requests/{id}/result",
+   "estado": "inferido",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "B263",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/health",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B264",
+   "grupo": "backend",
+   "metodo": "WS",
+   "ruta": "ws://127.0.0.1:4455",
+   "estado": "inferido",
+   "implementacion": "no_http",
+   "local": false
+  },
+  {
+   "id": "R01",
+   "grupo": "realtime",
+   "metodo": "WSS",
+   "ruta": "wss://api.openai.com/v1/realtime?intent=transcription",
+   "estado": "inferido",
+   "implementacion": "no_http",
+   "local": false
+  },
+  {
+   "id": "R02",
+   "grupo": "realtime",
+   "metodo": "WSS",
+   "ruta": "wss://api.x.ai/v1/realtime?model={model}[&conversation_id={id}]",
+   "estado": "inferido",
+   "implementacion": "no_http",
+   "local": false
+  },
+  {
+   "id": "R03",
+   "grupo": "realtime",
+   "metodo": "POST",
+   "ruta": "https://api.inworld.ai/tts/v1/voice:stream",
+   "estado": "inferido",
+   "implementacion": "externo_501",
+   "local": false
+  },
+  {
+   "id": "C01",
+   "grupo": "clerk",
+   "metodo": "GET",
+   "ruta": "https://{frontendApi}/npm/@clerk/clerk-js@{version}/dist/clerk.{variante}browser.js",
+   "estado": "inferido",
+   "implementacion": "externo_501",
+   "local": false
+  },
+  {
+   "id": "C02",
+   "grupo": "clerk",
+   "metodo": "POST",
+   "ruta": "https://{frontendApi}/v1/client/sync?redirect_url={urlActual}",
+   "estado": "inferido",
+   "implementacion": "externo_501",
+   "local": false
+  },
+  {
+   "id": "C03",
+   "grupo": "clerk",
+   "metodo": "GET",
+   "ruta": "https://accounts.dexterai.org/user",
+   "estado": "inferido",
+   "implementacion": "externo_501",
+   "local": false
+  },
+  {
+   "id": "C04",
+   "grupo": "clerk",
+   "metodo": "POST",
+   "ruta": "https://{frontendApi}/v1/verify | https://{frontendApi}/v1/tickets/accept",
+   "estado": "inferido",
+   "implementacion": "externo_501",
+   "local": false
+  },
+  {
+   "id": "C05",
+   "grupo": "clerk",
+   "metodo": "IPC",
+   "ruta": "clerk-oauth:open | clerk-oauth:ready | clerk-oauth:callback | clerk-token:get | clerk-token:set",
+   "estado": "inferido",
+   "implementacion": "no_http",
+   "local": false
+  },
+  {
+   "id": "C06",
+   "grupo": "clerk",
+   "metodo": "GET/POST",
+   "ruta": "https://{frontendApi}/v1/client/* | /me/* | /sign-in | /sign-up | /oauth/authorize | /verify/* | /factor-one | /factor-two | ...",
+   "estado": "inferido",
+   "implementacion": "externo_501",
+   "local": false
+  },
+  {
+   "estado": "inferido",
+   "grupo": "clerk",
+   "id": "C07",
+   "implementacion": "externo_501",
+   "local": false,
+   "metodo": "GET",
+   "ruta": "https://{frontendApi}/v1/commerce/products?payerType={subscriberType}"
+  },
+  {
+   "id": "T01",
+   "grupo": "telemetria",
+   "metodo": "POST",
+   "ruta": "https://o4512096377634816.ingest.us.sentry.io/api/4512100240130048/envelope/",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "T02",
+   "grupo": "telemetria",
+   "metodo": "POST",
+   "ruta": "https://o4512096377634816.ingest.us.sentry.io/api/4512100240130048/envelope/",
+   "estado": "inferido",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "T03",
+   "grupo": "telemetria",
+   "metodo": "POST",
+   "ruta": "https://clerk-telemetry.com/v1/event",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "T04",
+   "grupo": "telemetria",
+   "metodo": "GET",
+   "ruta": "https://www.cloudflare.com/cdn-cgi/trace",
+   "estado": "inferido",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "U01",
+   "grupo": "updater",
+   "metodo": "GET",
+   "ruta": "{feed}/latest.yml",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "U02",
+   "grupo": "updater",
+   "metodo": "GET",
+   "ruta": "{feed}/{archivo}",
+   "estado": "inferido",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "U03",
+   "grupo": "updater",
+   "metodo": "GET",
+   "ruta": "{origen}/ota-manifest.json",
+   "estado": "inferido",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "U04",
+   "grupo": "updater",
+   "metodo": "GET",
+   "ruta": "{origen}/{fichero OTA}",
+   "estado": "inferido",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "U05",
+   "grupo": "updater",
+   "metodo": "GET",
+   "ruta": "https://api.keygen.sh/v1/accounts/{account}/artifacts?product={product}",
+   "estado": "inferido",
+   "implementacion": "externo_501",
+   "local": false
+  },
+  {
+   "id": "W01",
+   "grupo": "widgets",
+   "metodo": "GET",
+   "ruta": "/v1/designer/a/{id}?w={width}",
+   "estado": "inferido",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "W02",
+   "grupo": "widgets",
+   "metodo": "GET",
+   "ruta": "https://www.youtube.com/iframe_api",
+   "estado": "observado",
+   "implementacion": "externo_501",
+   "local": false
+  },
+  {
+   "id": "W03",
+   "grupo": "widgets",
+   "metodo": "GET",
+   "ruta": "https://www.youtube-nocookie.com/embed/{videoId} | https://i.ytimg.com/{ruta} | https://s.ytimg.com/{ruta}",
+   "estado": "observado",
+   "implementacion": "externo_501",
+   "local": false
+  },
+  {
+   "id": "W04",
+   "grupo": "widgets",
+   "metodo": "GET",
+   "ruta": "https://api.deezer.com/{playlist|album}/{id}",
+   "estado": "inferido",
+   "implementacion": "externo_501",
+   "local": false
+  },
+  {
+   "id": "W05",
+   "grupo": "widgets",
+   "metodo": "GET",
+   "ruta": "https://open.spotify.com/{tipo}/{id}",
+   "estado": "inferido",
+   "implementacion": "externo_501",
+   "local": false
+  },
+  {
+   "id": "W06",
+   "grupo": "widgets",
+   "metodo": "GET",
+   "ruta": "https://music.apple.com/{ruta}",
+   "estado": "inferido",
+   "implementacion": "externo_501",
+   "local": false
+  },
+  {
+   "id": "W07",
+   "grupo": "widgets",
+   "metodo": "GET",
+   "ruta": "https://dexter.up.railway.app/{ruta} -> https://widgets.up.railway.app/{ruta}",
+   "estado": "inferido",
+   "implementacion": "externo_501",
+   "local": false
+  },
+  {
+   "id": "N01",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/access/account",
+   "estado": "observado",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "N02",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/access/redeem",
+   "estado": "observado",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "N03",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/billing/change-preview",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "N04",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/commands/preview",
+   "estado": "observado",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "N05",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/dexter-chat/thread",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "N06",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/feedback/checkin",
+   "estado": "observado",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "N07",
+   "grupo": "backend",
+   "metodo": "PATCH",
+   "ruta": "/integrations/{param}/enabled",
+   "estado": "observado",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "N08",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/moderation/ai-global-rule",
+   "estado": "observado",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "N09",
+   "grupo": "backend",
+   "metodo": "PUT",
+   "ruta": "/moderation/ai-global-rule",
+   "estado": "observado",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "id": "N10",
+   "grupo": "backend",
+   "metodo": "DELETE",
+   "ruta": "/moderation/blacklist/clear",
+   "estado": "observado",
+   "implementacion": "persistido",
+   "local": true
+  },
+  {
+   "estado": "inferido",
+   "grupo": "backend",
+   "id": "B265",
+   "implementacion": "real_local",
+   "local": true,
+   "metodo": "POST",
+   "ruta": "/auto-blur/session/start"
+  },
+  {
+   "estado": "inferido",
+   "grupo": "backend",
+   "id": "B266",
+   "implementacion": "real_local",
+   "local": true,
+   "metodo": "POST",
+   "ruta": "/auto-blur/session/end"
+  },
+  {
+   "estado": "inferido",
+   "grupo": "backend",
+   "id": "B267",
+   "implementacion": "real_local",
+   "local": true,
+   "metodo": "GET",
+   "ruta": "/auto-blur/status"
+  },
+  {
+   "estado": "inferido",
+   "grupo": "backend",
+   "id": "B268",
+   "implementacion": "real_local",
+   "local": true,
+   "metodo": "POST",
+   "ruta": "/auto-blur/notice"
+  },
+  {
+   "estado": "inferido",
+   "grupo": "backend",
+   "id": "B269",
+   "implementacion": "real_local",
+   "local": true,
+   "metodo": "POST",
+   "ruta": "/billing/blur-hours"
+  },
+  {
+   "estado": "observado",
+   "grupo": "backend",
+   "id": "B270",
+   "implementacion": "real_local",
+   "local": true,
+   "metodo": "POST",
+   "ruta": "/public/invite/{slug}/click"
+  },
+  {
+   "estado": "inferido",
+   "grupo": "backend",
+   "id": "B271",
+   "implementacion": "501_sin_clave",
+   "local": true,
+   "metodo": "GET",
+   "ruta": "/discord/oauth/callback"
+  },
+  {
+   "estado": "inferido",
+   "grupo": "backend",
+   "id": "B272",
+   "implementacion": "501_sin_clave",
+   "local": true,
+   "metodo": "GET",
+   "ruta": "/auth/twitch/callback"
+  },
+  {
+   "id": "B273",
+   "grupo": "backend",
+   "metodo": "GET",
+   "ruta": "/rewards/popups?lang={lang}",
+   "estado": "inferido",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B274",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/rewards/popups/show",
+   "estado": "inferido",
+   "implementacion": "real_local",
+   "local": true
+  },
+  {
+   "id": "B275",
+   "grupo": "backend",
+   "metodo": "POST",
+   "ruta": "/rewards/events",
+   "estado": "inferido",
+   "implementacion": "real_local",
+   "local": true
+  }
+ ]
+}

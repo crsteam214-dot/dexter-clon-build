@@ -1,0 +1,1247 @@
+{
+ "fuente": "Captura total Dexter 2026-12-06, sondeo-backend/resultados.json + respuestas/backend/*.curl-body|retry-body (cuerpos completos verificados contra Content-Length con curl).",
+ "nota": "Cada issue es el objeto Zod EXACTO devuelto por el backend real al enviar el cuerpo dummy del sondeo. El validador de server.py los reproduce: invalid_type con 'received undefined' = campo requerido (falta -> 400); invalid_value = enum solo si el campo esta presente; too_small/invalid_format = solo si presente y viola la regla; custom = solo con cuerpo vacio. v11 (replay): los 14 issues invalid_value marcados \"ausente\": true emiten tambien con el campo ausente (observado en el replay v11 con cuerpo {} o sin ese campo); el resto de invalid_value solo si el campo esta presente.",
+ "total_endpoints": 60,
+ "endpoints": {
+  "B05": {
+   "issues": [
+    {
+     "keyword": "invalid_value",
+     "instancePath": "/step",
+     "schemaPath": "#/step/invalid_value",
+     "message": "Invalid option: expected one of \"begin\"|\"welcome\"|\"twitch\"|\"obs\"|\"interaction\"|\"behavior\"|\"socials\"|\"notifications\"|\"ready\"|\"discord\"|\"telegram\"",
+     "params": {
+      "values": [
+       "begin",
+       "welcome",
+       "twitch",
+       "obs",
+       "interaction",
+       "behavior",
+       "socials",
+       "notifications",
+       "ready",
+       "discord",
+       "telegram"
+      ]
+     },
+     "ausente": true
+    },
+    {
+     "keyword": "invalid_value",
+     "instancePath": "/status",
+     "schemaPath": "#/status/invalid_value",
+     "message": "Invalid option: expected one of \"pending\"|\"completed\"|\"skipped\"",
+     "params": {
+      "values": [
+       "pending",
+       "completed",
+       "skipped"
+      ]
+     },
+     "ausente": true
+    }
+   ],
+   "fuente": "B05-patch-dexter-backend-prod-up-railway-app-v1-user-onboarding-progress.body"
+  },
+  "B10": {
+   "issues": [
+    {
+     "keyword": "invalid_value",
+     "instancePath": "/provider",
+     "schemaPath": "#/provider/invalid_value",
+     "message": "Invalid option: expected one of \"spotify\"|\"google\"",
+     "params": {
+      "values": [
+       "spotify",
+       "google"
+      ]
+     },
+     "ausente": true
+    }
+   ],
+   "fuente": "B10-post-dexter-backend-prod-up-railway-app-v1-integrations-test-id-0001-connect.body"
+  },
+  "B11": {
+   "issues": [
+    {
+     "keyword": "invalid_value",
+     "instancePath": "/provider",
+     "schemaPath": "#/provider/invalid_value",
+     "message": "Invalid option: expected one of \"spotify\"|\"google\"",
+     "params": {
+      "values": [
+       "spotify",
+       "google"
+      ]
+     },
+     "ausente": true
+    }
+   ],
+   "fuente": "B11-post-dexter-backend-prod-up-railway-app-v1-integrations-test-id-0001-disconnect.curl-body"
+  },
+  "B131": {
+   "issues": [
+    {
+     "keyword": "invalid_value",
+     "instancePath": "/platform",
+     "schemaPath": "#/platform/invalid_value",
+     "message": "Invalid option: expected one of \"twitch\"|\"kick\"|\"both\"",
+     "params": {
+      "values": [
+       "twitch",
+       "kick",
+       "both"
+      ]
+     }
+    }
+   ],
+   "fuente": "B131-post-dexter-backend-prod-up-railway-app-v1-stream-panel-chat-send.body"
+  },
+  "B134": {
+   "issues": [
+    {
+     "keyword": "invalid_value",
+     "instancePath": "/platform",
+     "schemaPath": "#/platform/invalid_value",
+     "message": "Invalid option: expected one of \"twitch\"|\"kick\"|\"both\"",
+     "params": {
+      "values": [
+       "twitch",
+       "kick",
+       "both"
+      ]
+     }
+    }
+   ],
+   "fuente": "B134-post-dexter-backend-prod-up-railway-app-v1-twitch-chat-send.body"
+  },
+  "B136": {
+   "issues": [
+    {
+     "keyword": "invalid_type",
+     "instancePath": "/keyword",
+     "schemaPath": "#/keyword/invalid_type",
+     "message": "Invalid input: expected string, received undefined",
+     "params": {
+      "expected": "string"
+     }
+    }
+   ],
+   "fuente": "B136-post-dexter-backend-prod-up-railway-app-v1-giveaways-start.curl-body"
+  },
+  "B140": {
+   "issues": [
+    {
+     "keyword": "invalid_type",
+     "instancePath": "/question",
+     "schemaPath": "#/question/invalid_type",
+     "message": "Invalid input: expected string, received undefined",
+     "params": {
+      "expected": "string"
+     }
+    },
+    {
+     "keyword": "invalid_type",
+     "instancePath": "/options",
+     "schemaPath": "#/options/invalid_type",
+     "message": "Invalid input: expected array, received undefined",
+     "params": {
+      "expected": "array"
+     }
+    }
+   ],
+   "fuente": "B140-post-dexter-backend-prod-up-railway-app-v1-polls-start.body"
+  },
+  "B143": {
+   "issues": [
+    {
+     "keyword": "invalid_value",
+     "instancePath": "/trigger_type",
+     "schemaPath": "#/trigger_type/invalid_value",
+     "message": "Invalid option: expected one of \"time\"|\"chat_keyword\"|\"viewer_count\"|\"follower_count\"|\"giveaway\"|\"stream\"",
+     "params": {
+      "values": [
+       "time",
+       "chat_keyword",
+       "viewer_count",
+       "follower_count",
+       "giveaway",
+       "stream"
+      ]
+     },
+     "ausente": true
+    }
+   ],
+   "fuente": "B143-post-dexter-backend-prod-up-railway-app-v1-reminders.curl-body"
+  },
+  "B151": {
+   "issues": [
+    {
+     "keyword": "invalid_value",
+     "instancePath": "/type",
+     "schemaPath": "#/type/invalid_value",
+     "message": "Invalid option: expected one of \"twitch_follow\"|\"twitch_sub\"|\"twitch_bits\"|\"twitch_raid\"|\"reminder_due\"|\"giveaway_ended\"|\"poll_ended\"|\"chat_reaction\"|\"admin_custom\"|\"chat_question\"|\"scheduled_action\"|\"stream_health\"",
+     "params": {
+      "values": [
+       "twitch_follow",
+       "twitch_sub",
+       "twitch_bits",
+       "twitch_raid",
+       "reminder_due",
+       "giveaway_ended",
+       "poll_ended",
+       "chat_reaction",
+       "admin_custom",
+       "chat_question",
+       "scheduled_action",
+       "stream_health"
+      ]
+     },
+     "ausente": true
+    }
+   ],
+   "fuente": "B151-put-dexter-backend-prod-up-railway-app-v1-notifications-preferences-test-id-0001.body"
+  },
+  "B157": {
+   "issues": [
+    {
+     "keyword": "invalid_type",
+     "instancePath": "/tool_name",
+     "schemaPath": "#/tool_name/invalid_type",
+     "message": "Invalid input: expected string, received undefined",
+     "params": {
+      "expected": "string"
+     }
+    },
+    {
+     "keyword": "invalid_type",
+     "instancePath": "/steps",
+     "schemaPath": "#/steps/invalid_type",
+     "message": "Invalid input: expected array, received undefined",
+     "params": {
+      "expected": "array"
+     }
+    },
+    {
+     "keyword": "invalid_type",
+     "instancePath": "/due_at",
+     "schemaPath": "#/due_at/invalid_type",
+     "message": "Invalid input: expected string, received undefined",
+     "params": {
+      "expected": "string"
+     }
+    },
+    {
+     "keyword": "invalid_type",
+     "instancePath": "/label",
+     "schemaPath": "#/label/invalid_type",
+     "message": "Invalid input: expected string, received undefined",
+     "params": {
+      "expected": "string"
+     }
+    }
+   ],
+   "fuente": "B157-post-dexter-backend-prod-up-railway-app-v1-scheduled-actions.body"
+  },
+  "B164": {
+   "issues": [
+    {
+     "keyword": "invalid_format",
+     "instancePath": "/id",
+     "schemaPath": "#/id/invalid_format",
+     "message": "Invalid UUID",
+     "params": {
+      "origin": "string",
+      "format": "uuid",
+      "pattern": "/^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$/"
+     }
+    }
+   ],
+   "fuente": "B164-get-dexter-backend-prod-up-railway-app-v1-workflows-test-id-0001.curl-body"
+  },
+  "B165": {
+   "issues": [
+    {
+     "keyword": "invalid_format",
+     "instancePath": "/id",
+     "schemaPath": "#/id/invalid_format",
+     "message": "Invalid UUID",
+     "params": {
+      "origin": "string",
+      "format": "uuid",
+      "pattern": "/^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$/"
+     }
+    }
+   ],
+   "fuente": "B165-put-dexter-backend-prod-up-railway-app-v1-workflows-test-id-0001.body"
+  },
+  "B166": {
+   "issues": [
+    {
+     "keyword": "invalid_format",
+     "instancePath": "/id",
+     "schemaPath": "#/id/invalid_format",
+     "message": "Invalid UUID",
+     "params": {
+      "origin": "string",
+      "format": "uuid",
+      "pattern": "/^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$/"
+     }
+    }
+   ],
+   "fuente": "B166-delete-dexter-backend-prod-up-railway-app-v1-workflows-test-id-0001.body"
+  },
+  "B167": {
+   "issues": [
+    {
+     "keyword": "invalid_format",
+     "instancePath": "/id",
+     "schemaPath": "#/id/invalid_format",
+     "message": "Invalid UUID",
+     "params": {
+      "origin": "string",
+      "format": "uuid",
+      "pattern": "/^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$/"
+     }
+    }
+   ],
+   "fuente": "B167-post-dexter-backend-prod-up-railway-app-v1-workflows-test-id-0001-duplicate.body"
+  },
+  "B168": {
+   "issues": [
+    {
+     "keyword": "invalid_type",
+     "instancePath": "/request",
+     "schemaPath": "#/request/invalid_type",
+     "message": "Invalid input: expected string, received undefined",
+     "params": {
+      "expected": "string"
+     }
+    }
+   ],
+   "fuente": "B168-post-dexter-backend-prod-up-railway-app-v1-workflows-draft.body"
+  },
+  "B17": {
+   "issues": [
+    {
+     "keyword": "invalid_type",
+     "instancePath": "/name",
+     "schemaPath": "#/name/invalid_type",
+     "message": "Invalid input: expected string, received undefined",
+     "params": {
+      "expected": "string"
+     }
+    },
+    {
+     "keyword": "invalid_type",
+     "instancePath": "/content",
+     "schemaPath": "#/content/invalid_type",
+     "message": "Invalid input: expected string, received undefined",
+     "params": {
+      "expected": "string"
+     }
+    }
+   ],
+   "fuente": "B17-post-dexter-backend-prod-up-railway-app-v1-templates.body"
+  },
+  "B170": {
+   "issues": [
+    {
+     "keyword": "invalid_type",
+     "instancePath": "/workflow_id",
+     "schemaPath": "#/workflow_id/invalid_type",
+     "message": "Invalid input: expected string, received undefined",
+     "params": {
+      "expected": "string"
+     }
+    },
+    {
+     "keyword": "invalid_value",
+     "instancePath": "/source",
+     "schemaPath": "#/source/invalid_value",
+     "message": "Invalid option: expected one of \"voice\"|\"manual\"|\"event\"",
+     "params": {
+      "values": [
+       "voice",
+       "manual",
+       "event"
+      ]
+     },
+     "ausente": true
+    },
+    {
+     "keyword": "invalid_type",
+     "instancePath": "/idempotency_key",
+     "schemaPath": "#/idempotency_key/invalid_type",
+     "message": "Invalid input: expected string, received undefined",
+     "params": {
+      "expected": "string"
+     }
+    }
+   ],
+   "fuente": "B170-post-dexter-backend-prod-up-railway-app-v1-workflows-runs.body"
+  },
+  "B171": {
+   "issues": [
+    {
+     "keyword": "invalid_format",
+     "instancePath": "/id",
+     "schemaPath": "#/id/invalid_format",
+     "message": "Invalid UUID",
+     "params": {
+      "origin": "string",
+      "format": "uuid",
+      "pattern": "/^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$/"
+     }
+    }
+   ],
+   "fuente": "B171-patch-dexter-backend-prod-up-railway-app-v1-workflows-runs-test-id-0001.body"
+  },
+  "B174": {
+   "issues": [
+    {
+     "keyword": "invalid_type",
+     "instancePath": "/messages",
+     "schemaPath": "#/messages/invalid_type",
+     "message": "Invalid input: expected array, received undefined",
+     "params": {
+      "expected": "array"
+     }
+    }
+   ],
+   "fuente": "B174-post-dexter-backend-prod-up-railway-app-v1-assistant-chat-summarize.curl-body"
+  },
+  "B175": {
+   "issues": [
+    {
+     "keyword": "invalid_value",
+     "instancePath": "/kind",
+     "schemaPath": "#/kind/invalid_value",
+     "message": "Invalid option: expected one of \"incident\"|\"session\"",
+     "params": {
+      "values": [
+       "incident",
+       "session"
+      ]
+     },
+     "ausente": true
+    }
+   ],
+   "fuente": "B175-post-dexter-backend-prod-up-railway-app-v1-diagnostics-report.body"
+  },
+  "B177": {
+   "issues": [
+    {
+     "keyword": "too_small",
+     "instancePath": "/audio_wav_b64",
+     "schemaPath": "#/audio_wav_b64/too_small",
+     "message": "Too small: expected string to have >=100 characters",
+     "params": {
+      "origin": "string",
+      "minimum": 100,
+      "inclusive": true
+     }
+    },
+    {
+     "keyword": "invalid_value",
+     "instancePath": "/kind",
+     "schemaPath": "#/kind/invalid_value",
+     "message": "Invalid option: expected one of \"pos\"|\"neg\"|\"false_wake\"|\"missed_wake\"",
+     "params": {
+      "values": [
+       "pos",
+       "neg",
+       "false_wake",
+       "missed_wake"
+      ]
+     }
+    }
+   ],
+   "fuente": "B177-post-dexter-backend-prod-up-railway-app-v1-wakeword-samples.body"
+  },
+  "B179": {
+   "issues": [
+    {
+     "keyword": "invalid_value",
+     "instancePath": "/difficulty",
+     "schemaPath": "#/difficulty/invalid_value",
+     "message": "Invalid option: expected one of \"Chill\"|\"Normal\"|\"Sweaty\"",
+     "params": {
+      "values": [
+       "Chill",
+       "Normal",
+       "Sweaty"
+      ]
+     }
+    }
+   ],
+   "fuente": "B179-get-dexter-backend-prod-up-railway-app-v1-game-shoot-dexter-board-difficulty-easy.body"
+  },
+  "B180": {
+   "issues": [
+    {
+     "keyword": "invalid_value",
+     "instancePath": "/difficulty",
+     "schemaPath": "#/difficulty/invalid_value",
+     "message": "Invalid option: expected one of \"Chill\"|\"Normal\"|\"Sweaty\"",
+     "params": {
+      "values": [
+       "Chill",
+       "Normal",
+       "Sweaty"
+      ]
+     }
+    }
+   ],
+   "fuente": "B180-post-dexter-backend-prod-up-railway-app-v1-game-shoot-dexter-runs.body"
+  },
+  "B181": {
+   "issues": [
+    {
+     "keyword": "invalid_format",
+     "instancePath": "/run_id",
+     "schemaPath": "#/run_id/invalid_format",
+     "message": "Invalid UUID",
+     "params": {
+      "origin": "string",
+      "format": "uuid",
+      "pattern": "/^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$/"
+     }
+    },
+    {
+     "keyword": "invalid_value",
+     "instancePath": "/difficulty",
+     "schemaPath": "#/difficulty/invalid_value",
+     "message": "Invalid option: expected one of \"Chill\"|\"Normal\"|\"Sweaty\"",
+     "params": {
+      "values": [
+       "Chill",
+       "Normal",
+       "Sweaty"
+      ]
+     }
+    },
+    {
+     "keyword": "invalid_type",
+     "instancePath": "/shots",
+     "schemaPath": "#/shots/invalid_type",
+     "message": "Invalid input: expected array, received number",
+     "params": {
+      "expected": "array"
+     }
+    }
+   ],
+   "fuente": "B181-post-dexter-backend-prod-up-railway-app-v1-game-shoot-dexter-scores.body"
+  },
+  "B187": {
+   "issues": [
+    {
+     "keyword": "invalid_type",
+     "instancePath": "/key",
+     "schemaPath": "#/key/invalid_type",
+     "message": "Invalid input: expected string, received undefined",
+     "params": {
+      "expected": "string"
+     }
+    }
+   ],
+   "fuente": "B187-post-dexter-backend-prod-up-railway-app-v1-feedback-checkin-heard.retry-body"
+  },
+  "B189": {
+   "issues": [
+    {
+     "keyword": "invalid_value",
+     "instancePath": "/version",
+     "schemaPath": "#/version/invalid_value",
+     "message": "Invalid input: expected \"v1\"",
+     "params": {
+      "values": [
+       "v1"
+      ]
+     },
+     "ausente": true
+    },
+    {
+     "keyword": "invalid_type",
+     "instancePath": "/seconds",
+     "schemaPath": "#/seconds/invalid_type",
+     "message": "Invalid input: expected number, received undefined",
+     "params": {
+      "expected": "number"
+     }
+    },
+    {
+     "keyword": "invalid_type",
+     "instancePath": "/answers",
+     "schemaPath": "#/answers/invalid_type",
+     "message": "Invalid input: expected object, received undefined",
+     "params": {
+      "expected": "object"
+     }
+    }
+   ],
+   "fuente": "B189-post-dexter-backend-prod-up-railway-app-v1-feedback-survey.body"
+  },
+  "B191": {
+   "issues": [
+    {
+     "keyword": "invalid_value",
+     "instancePath": "/source",
+     "schemaPath": "#/source/invalid_value",
+     "message": "Invalid option: expected one of \"installer\"|\"link\"|\"matched\"|\"typed\"",
+     "params": {
+      "values": [
+       "installer",
+       "link",
+       "matched",
+       "typed"
+      ]
+     }
+    }
+   ],
+   "fuente": "B191-post-dexter-backend-prod-up-railway-app-v1-rewards-code.body"
+  },
+  "B192": {
+   "issues": [
+    {
+     "keyword": "invalid_format",
+     "instancePath": "/id",
+     "schemaPath": "#/id/invalid_format",
+     "message": "Invalid UUID",
+     "params": {
+      "origin": "string",
+      "format": "uuid",
+      "pattern": "/^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$/"
+     }
+    }
+   ],
+   "fuente": "B192-post-dexter-backend-prod-up-railway-app-v1-rewards-test-id-0001-choose.body"
+  },
+  "B197": {
+   "issues": [
+    {
+     "keyword": "invalid_value",
+     "instancePath": "/plan",
+     "schemaPath": "#/plan/invalid_value",
+     "message": "Invalid option: expected one of \"standard\"|\"pro\"|\"max\"",
+     "params": {
+      "values": [
+       "standard",
+       "pro",
+       "max"
+      ]
+     }
+    },
+    {
+     "keyword": "invalid_value",
+     "instancePath": "/interval",
+     "schemaPath": "#/interval/invalid_value",
+     "message": "Invalid option: expected one of \"month\"|\"year\"",
+     "params": {
+      "values": [
+       "month",
+       "year"
+      ]
+     }
+    }
+   ],
+   "fuente": "B197-post-dexter-backend-prod-up-railway-app-v1-billing-checkout.curl-body"
+  },
+  "B199": {
+   "issues": [
+    {
+     "keyword": "invalid_value",
+     "instancePath": "/plan",
+     "schemaPath": "#/plan/invalid_value",
+     "message": "Invalid option: expected one of \"standard\"|\"pro\"|\"max\"",
+     "params": {
+      "values": [
+       "standard",
+       "pro",
+       "max"
+      ]
+     }
+    },
+    {
+     "keyword": "invalid_value",
+     "instancePath": "/interval",
+     "schemaPath": "#/interval/invalid_value",
+     "message": "Invalid option: expected one of \"month\"|\"year\"",
+     "params": {
+      "values": [
+       "month",
+       "year"
+      ]
+     }
+    }
+   ],
+   "fuente": "B199-get-dexter-backend-prod-up-railway-app-v1-billing-change-preview-plan-free-interval-day.body"
+  },
+  "B200": {
+   "issues": [
+    {
+     "keyword": "invalid_value",
+     "instancePath": "/plan",
+     "schemaPath": "#/plan/invalid_value",
+     "message": "Invalid option: expected one of \"standard\"|\"pro\"|\"max\"",
+     "params": {
+      "values": [
+       "standard",
+       "pro",
+       "max"
+      ]
+     }
+    },
+    {
+     "keyword": "invalid_value",
+     "instancePath": "/interval",
+     "schemaPath": "#/interval/invalid_value",
+     "message": "Invalid option: expected one of \"month\"|\"year\"",
+     "params": {
+      "values": [
+       "month",
+       "year"
+      ]
+     }
+    }
+   ],
+   "fuente": "B200-post-dexter-backend-prod-up-railway-app-v1-billing-change-plan.body"
+  },
+  "B202": {
+   "issues": [
+    {
+     "keyword": "invalid_value",
+     "instancePath": "/reason",
+     "schemaPath": "#/reason/invalid_value",
+     "message": "Invalid option: expected one of \"too_expensive\"|\"not_streaming\"|\"missing_feature\"|\"broken\"|\"other\"",
+     "params": {
+      "values": [
+       "too_expensive",
+       "not_streaming",
+       "missing_feature",
+       "broken",
+       "other"
+      ]
+     }
+    }
+   ],
+   "fuente": "B202-post-dexter-backend-prod-up-railway-app-v1-billing-cancel.body"
+  },
+  "B203": {
+   "issues": [
+    {
+     "keyword": "too_small",
+     "instancePath": "/credits",
+     "schemaPath": "#/credits/too_small",
+     "message": "Too small: expected number to be >0",
+     "params": {
+      "origin": "number",
+      "minimum": 0,
+      "inclusive": false
+     }
+    }
+   ],
+   "fuente": "B203-post-dexter-backend-prod-up-railway-app-v1-billing-credits.body"
+  },
+  "B205": {
+   "issues": [
+    {
+     "keyword": "too_small",
+     "instancePath": "/events",
+     "schemaPath": "#/events/too_small",
+     "message": "Too small: expected array to have >=1 items",
+     "params": {
+      "origin": "array",
+      "minimum": 1,
+      "inclusive": true
+     }
+    }
+   ],
+   "fuente": "B205-post-dexter-backend-prod-up-railway-app-v1-billing-events.curl-body"
+  },
+  "B206": {
+   "issues": [
+    {
+     "keyword": "invalid_format",
+     "instancePath": "/id",
+     "schemaPath": "#/id/invalid_format",
+     "message": "Invalid UUID",
+     "params": {
+      "origin": "string",
+      "format": "uuid",
+      "pattern": "/^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$/"
+     }
+    }
+   ],
+   "fuente": "B206-post-dexter-backend-prod-up-railway-app-v1-billing-offers-test-id-0001-seen.curl-body"
+  },
+  "B207": {
+   "issues": [
+    {
+     "keyword": "invalid_format",
+     "instancePath": "/id",
+     "schemaPath": "#/id/invalid_format",
+     "message": "Invalid UUID",
+     "params": {
+      "origin": "string",
+      "format": "uuid",
+      "pattern": "/^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$/"
+     }
+    }
+   ],
+   "fuente": "B207-post-dexter-backend-prod-up-railway-app-v1-billing-offers-test-id-0001-close.curl-body"
+  },
+  "B208": {
+   "issues": [
+    {
+     "keyword": "invalid_format",
+     "instancePath": "/id",
+     "schemaPath": "#/id/invalid_format",
+     "message": "Invalid UUID",
+     "params": {
+      "origin": "string",
+      "format": "uuid",
+      "pattern": "/^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$/"
+     }
+    }
+   ],
+   "fuente": "B208-post-dexter-backend-prod-up-railway-app-v1-billing-offers-test-id-0001-claim.body"
+  },
+  "B21": {
+   "issues": [
+    {
+     "keyword": "invalid_type",
+     "instancePath": "/name",
+     "schemaPath": "#/name/invalid_type",
+     "message": "Invalid input: expected string, received undefined",
+     "params": {
+      "expected": "string"
+     }
+    }
+   ],
+   "fuente": "B21-post-dexter-backend-prod-up-railway-app-v1-music-playlists.body"
+  },
+  "B218": {
+   "issues": [
+    {
+     "keyword": "invalid_type",
+     "instancePath": "/command",
+     "schemaPath": "#/command/invalid_type",
+     "message": "Invalid input: expected string, received undefined",
+     "params": {
+      "expected": "string"
+     }
+    },
+    {
+     "keyword": "invalid_type",
+     "instancePath": "/response",
+     "schemaPath": "#/response/invalid_type",
+     "message": "Invalid input: expected string, received undefined",
+     "params": {
+      "expected": "string"
+     }
+    }
+   ],
+   "fuente": "B218-post-dexter-backend-prod-up-railway-app-v1-commands.body"
+  },
+  "B229": {
+   "issues": [
+    {
+     "keyword": "custom",
+     "instancePath": "/",
+     "schemaPath": "#//custom",
+     "message": "Nothing to update",
+     "params": {}
+    }
+   ],
+   "fuente": "B229-patch-dexter-backend-prod-up-railway-app-v1-notes-test-id-0001.body"
+  },
+  "B25": {
+   "issues": [
+    {
+     "keyword": "too_small",
+     "instancePath": "/tracks",
+     "schemaPath": "#/tracks/too_small",
+     "message": "Too small: expected array to have >=1 items",
+     "params": {
+      "origin": "array",
+      "minimum": 1,
+      "inclusive": true
+     }
+    }
+   ],
+   "fuente": "B25-post-dexter-backend-prod-up-railway-app-v1-music-playlists-test-id-0001-tracks.body"
+  },
+  "B255": {
+   "cuerpo_exacto": {
+    "ok": false,
+    "error": "VALIDATION_FAILED",
+    "message": ": Invalid UUID"
+   },
+   "campo_uuid": "id",
+   "fuente": "B255-post-dexter-backend-prod-up-railway-app-v1-designer-legacy-test-id-0001-replace.body"
+  },
+  "B257": {
+   "cuerpo_exacto": {
+    "ok": false,
+    "error": "VALIDATION_FAILED",
+    "message": ": Invalid UUID"
+   },
+   "campo_uuid": "id",
+   "fuente": "B257-get-dexter-backend-prod-up-railway-app-v1-designer-widgets-test-id-0001.curl-body"
+  },
+  "B26": {
+   "issues": [
+    {
+     "keyword": "too_small",
+     "instancePath": "/track_ids",
+     "schemaPath": "#/track_ids/too_small",
+     "message": "Too small: expected array to have >=1 items",
+     "params": {
+      "origin": "array",
+      "minimum": 1,
+      "inclusive": true
+     }
+    }
+   ],
+   "fuente": "B26-put-dexter-backend-prod-up-railway-app-v1-music-playlists-test-id-0001-order.body"
+  },
+  "B28": {
+   "issues": [
+    {
+     "keyword": "invalid_type",
+     "instancePath": "/video_id",
+     "schemaPath": "#/video_id/invalid_type",
+     "message": "Invalid input: expected string, received undefined",
+     "params": {
+      "expected": "string"
+     }
+    }
+   ],
+   "fuente": "B28-patch-dexter-backend-prod-up-railway-app-v1-music-playlists-test-id-0001-tracks-test-track-0001.body"
+  },
+  "B30": {
+   "issues": [
+    {
+     "keyword": "invalid_type",
+     "instancePath": "/query",
+     "schemaPath": "#/query/invalid_type",
+     "message": "Invalid input: expected string, received undefined",
+     "params": {
+      "expected": "string"
+     }
+    }
+   ],
+   "fuente": "B30-post-dexter-backend-prod-up-railway-app-v1-music-tracks-search.body"
+  },
+  "B32": {
+   "issues": [
+    {
+     "keyword": "too_small",
+     "instancePath": "/images",
+     "schemaPath": "#/images/too_small",
+     "message": "Too small: expected array to have >=1 items",
+     "params": {
+      "origin": "array",
+      "minimum": 1,
+      "inclusive": true
+     }
+    }
+   ],
+   "fuente": "B32-post-dexter-backend-prod-up-railway-app-v1-music-import-screenshots.body"
+  },
+  "B40": {
+   "issues": [
+    {
+     "keyword": "invalid_type",
+     "instancePath": "/word",
+     "schemaPath": "#/word/invalid_type",
+     "message": "Invalid input: expected string, received undefined",
+     "params": {
+      "expected": "string"
+     }
+    }
+   ],
+   "fuente": "B40-post-dexter-backend-prod-up-railway-app-v1-moderation-blacklist-add.body"
+  },
+  "B41": {
+   "issues": [
+    {
+     "keyword": "invalid_type",
+     "instancePath": "/words",
+     "schemaPath": "#/words/invalid_type",
+     "message": "Invalid input: expected array, received undefined",
+     "params": {
+      "expected": "array"
+     }
+    }
+   ],
+   "fuente": "B41-post-dexter-backend-prod-up-railway-app-v1-moderation-blacklist-add-many.body"
+  },
+  "B44": {
+   "issues": [
+    {
+     "keyword": "invalid_type",
+     "instancePath": "/rule",
+     "schemaPath": "#/rule/invalid_type",
+     "message": "Invalid input: expected string, received undefined",
+     "params": {
+      "expected": "string"
+     }
+    },
+    {
+     "keyword": "invalid_value",
+     "instancePath": "/action",
+     "schemaPath": "#/action/invalid_value",
+     "message": "Invalid option: expected one of \"timeout\"|\"ban\"",
+     "params": {
+      "values": [
+       "timeout",
+       "ban"
+      ]
+     },
+     "ausente": true
+    }
+   ],
+   "fuente": "B44-post-dexter-backend-prod-up-railway-app-v1-moderation-ai-rules-add.curl-body"
+  },
+  "B45": {
+   "issues": [
+    {
+     "keyword": "invalid_type",
+     "instancePath": "/rule",
+     "schemaPath": "#/rule/invalid_type",
+     "message": "Invalid input: expected string, received undefined",
+     "params": {
+      "expected": "string"
+     }
+    },
+    {
+     "keyword": "invalid_value",
+     "instancePath": "/action",
+     "schemaPath": "#/action/invalid_value",
+     "message": "Invalid option: expected one of \"timeout\"|\"ban\"",
+     "params": {
+      "values": [
+       "timeout",
+       "ban"
+      ]
+     },
+     "ausente": true
+    }
+   ],
+   "fuente": "B45-patch-dexter-backend-prod-up-railway-app-v1-moderation-ai-rules-test-id-0001.curl-body"
+  },
+  "B50": {
+   "issues": [
+    {
+     "keyword": "invalid_value",
+     "instancePath": "/trigger",
+     "schemaPath": "#/trigger/invalid_value",
+     "message": "Invalid option: expected one of \"follow\"|\"sub\"|\"bits\"|\"raid\"",
+     "params": {
+      "values": [
+       "follow",
+       "sub",
+       "bits",
+       "raid"
+      ]
+     },
+     "ausente": true
+    }
+   ],
+   "fuente": "B50-post-dexter-backend-prod-up-railway-app-v1-chat-assist-events.body"
+  },
+  "B51": {
+   "issues": [
+    {
+     "keyword": "custom",
+     "instancePath": "/",
+     "schemaPath": "#//custom",
+     "message": "Empty event change",
+     "params": {}
+    }
+   ],
+   "fuente": "B51-patch-dexter-backend-prod-up-railway-app-v1-chat-assist-events-test-id-0001.curl-body"
+  },
+  "B58": {
+   "issues": [
+    {
+     "keyword": "invalid_value",
+     "instancePath": "/origin",
+     "schemaPath": "#/origin/invalid_value",
+     "message": "Invalid option: expected one of \"voice\"|\"chat\"",
+     "params": {
+      "values": [
+       "voice",
+       "chat"
+      ]
+     }
+    }
+   ],
+   "fuente": "B58-post-dexter-backend-prod-up-railway-app-v1-orchestrator-interpret.body"
+  },
+  "B59": {
+   "issues": [
+    {
+     "keyword": "invalid_value",
+     "instancePath": "/role",
+     "schemaPath": "#/role/invalid_value",
+     "message": "Invalid option: expected one of \"user\"|\"assistant\"",
+     "params": {
+      "values": [
+       "user",
+       "assistant"
+      ]
+     }
+    },
+    {
+     "keyword": "invalid_value",
+     "instancePath": "/kind",
+     "schemaPath": "#/kind/invalid_value",
+     "message": "Invalid option: expected one of \"user\"|\"frontal\"|\"final\"",
+     "params": {
+      "values": [
+       "user",
+       "frontal",
+       "final"
+      ]
+     }
+    }
+   ],
+   "fuente": "B59-post-dexter-backend-prod-up-railway-app-v1-orchestrator-transcript-turn.body"
+  },
+  "B74": {
+   "issues": [
+    {
+     "keyword": "invalid_type",
+     "instancePath": "/device_id",
+     "schemaPath": "#/device_id/invalid_type",
+     "message": "Invalid input: expected string, received undefined",
+     "params": {
+      "expected": "string"
+     }
+    },
+    {
+     "keyword": "invalid_value",
+     "instancePath": "/platform",
+     "schemaPath": "#/platform/invalid_value",
+     "message": "Invalid option: expected one of \"win32\"|\"darwin\"",
+     "params": {
+      "values": [
+       "win32",
+       "darwin"
+      ]
+     },
+     "ausente": true
+    },
+    {
+     "keyword": "invalid_type",
+     "instancePath": "/captured_at",
+     "schemaPath": "#/captured_at/invalid_type",
+     "message": "Invalid input: expected string, received undefined",
+     "params": {
+      "expected": "string"
+     }
+    },
+    {
+     "keyword": "invalid_type",
+     "instancePath": "/apps",
+     "schemaPath": "#/apps/invalid_type",
+     "message": "Invalid input: expected array, received undefined",
+     "params": {
+      "expected": "array"
+     }
+    }
+   ],
+   "fuente": "B74-post-dexter-backend-prod-up-railway-app-v1-desktop-apps-snapshot.body"
+  },
+  "B75": {
+   "issues": [
+    {
+     "keyword": "invalid_value",
+     "instancePath": "/state",
+     "schemaPath": "#/state/invalid_value",
+     "message": "Invalid option: expected one of \"ready\"|\"connecting\"|\"not_running\"|\"not_installed\"|\"ws_server_off\"|\"auth_failed\"|\"too_old\"|\"not_connected\"|\"app_offline\"|\"unknown\"",
+     "params": {
+      "values": [
+       "ready",
+       "connecting",
+       "not_running",
+       "not_installed",
+       "ws_server_off",
+       "auth_failed",
+       "too_old",
+       "not_connected",
+       "app_offline",
+       "unknown"
+      ]
+     },
+     "ausente": true
+    }
+   ],
+   "fuente": "B75-post-dexter-backend-prod-up-railway-app-v1-desktop-obs-status.body"
+  },
+  "B87": {
+   "issues": [
+    {
+     "keyword": "invalid_format",
+     "instancePath": "/guild_id",
+     "schemaPath": "#/guild_id/invalid_format",
+     "message": "Invalid string: must match pattern /^\\d{17,20}$/",
+     "params": {
+      "origin": "string",
+      "format": "regex",
+      "pattern": "/^\\d{17,20}$/"
+     }
+    }
+   ],
+   "fuente": "B87-get-dexter-backend-prod-up-railway-app-v1-discord-channels-guild-id-test-guild-0001.curl-body"
+  },
+  "B92": {
+   "issues": [
+    {
+     "keyword": "invalid_value",
+     "instancePath": "/domain",
+     "schemaPath": "#/domain/invalid_value",
+     "message": "Invalid option: expected one of \"spotify\"|\"obs\"|\"giveaways\"|\"polls\"|\"timers\"|\"telegram\"|\"discord\"|\"twitch\"|\"moderation\"",
+     "params": {
+      "values": [
+       "spotify",
+       "obs",
+       "giveaways",
+       "polls",
+       "timers",
+       "telegram",
+       "discord",
+       "twitch",
+       "moderation"
+      ]
+     }
+    }
+   ],
+   "fuente": "B92-post-dexter-backend-prod-up-railway-app-v1-execute-step.body"
+  },
+  "B95": {
+   "issues": [
+    {
+     "keyword": "invalid_value",
+     "instancePath": "/status",
+     "schemaPath": "#/status/invalid_value",
+     "message": "Invalid option: expected one of \"success\"|\"partial\"|\"failed\"|\"unsupported\"|\"skipped\"",
+     "params": {
+      "values": [
+       "success",
+       "partial",
+       "failed",
+       "unsupported",
+       "skipped"
+      ]
+     }
+    }
+   ],
+   "fuente": "B95-post-dexter-backend-prod-up-railway-app-v1-execute-tool-log.curl-body"
+  }
+ }
+}
