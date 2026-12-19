@@ -1,0 +1,17 @@
+version: 3.5.7
+files:
+  - url: Dexter-Mac-3.5.7-x64-Installer.zip
+    sha512: S+yfva9EZObfOg9IT//Tlc5MSL8ll7M6V+1wOLv5IuGvFg4BQQlOdEPvQV36uxsIqlh97YMmcGb6R9HTpBOOcA==
+    size: 136074722
+  - url: Dexter-Mac-3.5.7-arm64-Installer.zip
+    sha512: tNQ4AttlwXgZK4qtHciFLKhOxUiKtdnx9wS7DOTmaVxG268hx4NAwVtNCc+Z6QrT14qebBUJ/sJzEJ5161WOAg==
+    size: 128039471
+  - url: Dexter-Mac-3.5.7-x64-Installer.dmg
+    sha512: Qm/pFUabj0Z0VxYFqXRC8wNcU4qpSVV03dw/MLWX1nxCNMqOjwM4S1tsEwaQE2CGqBVazRK30tz3LlO62AWDNw==
+    size: 140218727
+  - url: Dexter-Mac-3.5.7-arm64-Installer.dmg
+    sha512: G1a8eVZs406vk0fl4yVujht2RhaAIGq+y/mtyhffPoc5XDHDavPwoRObFKoOv9pG3FgeAfzOlThiL03Do7Jscg==
+    size: 132205719
+path: Dexter-Mac-3.5.7-x64-Installer.zip
+sha512: S+yfva9EZObfOg9IT//Tlc5MSL8ll7M6V+1wOLv5IuGvFg4BQQlOdEPvQV36uxsIqlh97YMmcGb6R9HTpBOOcA==
+releaseDate: '2026-12-09T08:43:53.553Z'
