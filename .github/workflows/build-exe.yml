@@ -1,0 +1,88 @@
+name: build-exe
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Diagnóstico runner
+        shell: pwsh
+        run: |
+          $PSVersionTable | Out-String | Write-Host
+          python --version; git --version
+          Get-Item "C:\Program Files\7-Zip\7z.exe" | Format-List FullName,Length
+          Get-ChildItem -Recurse -File | Measure-Object Length -Sum | Format-List Count,Sum
+      - name: Backend health (antes de compilar)
+        shell: pwsh
+        run: |
+          $p = Start-Process python -ArgumentList "backend/server.py","--port","18099","--db","$env:RUNNER_TEMP\test.db" -PassThru -RedirectStandardOutput backend.log -RedirectStandardError backend.err
+          $ok = $false
+          for ($i=0; $i -lt 60; $i++) {
+            try { $r = Invoke-WebRequest -UseBasicParsing http://127.0.0.1:18099/health -TimeoutSec 2
+                  Write-Host "health $($r.StatusCode) $($r.Content)"; $ok = $true; break }
+            catch { Start-Sleep -Milliseconds 500 }
+          }
+          Get-Content backend.log -ErrorAction SilentlyContinue
+          Get-Content backend.err -ErrorAction SilentlyContinue
+          if (-not $p.HasExited) { Stop-Process -Id $p.Id -Force }
+          if (-not $ok) { throw "backend health FAILED" }
+      - name: Compilar instalador .exe
+        shell: pwsh
+        run: python build/build_exe.py 2>&1 | Tee-Object build.log
+      - name: Verificar arranque (backend embebido + frontend)
+        shell: pwsh
+        run: |
+          $stage = "work\stage"
+          $back = Start-Process "$stage\python\python.exe" -ArgumentList "$stage\backend\server.py","--port","18080","--db","$env:RUNNER_TEMP\stage.db" -WorkingDirectory "$stage\backend" -PassThru -RedirectStandardOutput stage-backend.log -RedirectStandardError stage-backend.err
+          $ok = $false
+          for ($i=0; $i -lt 60; $i++) {
+            try { $r = Invoke-WebRequest -UseBasicParsing http://127.0.0.1:18080/health -TimeoutSec 2
+                  Write-Host "stage health $($r.StatusCode) $($r.Content)"; $ok = $true; break }
+            catch { Start-Sleep -Milliseconds 500 }
+          }
+          $app = Start-Process "$stage\app\DexterClon.exe" -PassThru
+          Start-Sleep -Seconds 15
+          $alive = -not $app.HasExited
+          Write-Host "frontend alive after 15s: $alive (pid $($app.Id))"
+          Get-Process DexterClon -ErrorAction SilentlyContinue | Format-Table Id,ProcessName,WorkingSet64
+          Stop-Process -Name DexterClon -Force -ErrorAction SilentlyContinue
+          if (-not $back.HasExited) { Stop-Process -Id $back.Id -Force }
+          Get-Content stage-backend.log -ErrorAction SilentlyContinue
+          Get-Content stage-backend.err -ErrorAction SilentlyContinue
+          if (-not $ok) { throw "stage backend health FAILED" }
+          if (-not $alive) { throw "frontend exited early" }
+      - name: Resumen artefacto
+        if: always()
+        shell: pwsh
+        run: |
+          Get-ChildItem dist -ErrorAction SilentlyContinue | Format-Table Name,Length
+          if (Test-Path dist\DexterClon-Setup.exe) {
+            Get-FileHash dist\DexterClon-Setup.exe -Algorithm SHA256 | Format-List
+            Get-FileHash dist\DexterClon-Setup.exe -Algorithm MD5 | Format-List
+          }
+      - name: Subir instalador
+        uses: actions/upload-artifact@v4
+        with:
+          name: DexterClon-Setup
+          path: |
+            dist/DexterClon-Setup.exe
+            dist/DexterClon-Setup.exe.sha256
+          if-no-files-found: error
+      - name: Subir logs (siempre)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: build-logs
+          path: |
+            build.log
+            backend.log
+            backend.err
+            stage-backend.log
+            stage-backend.err
+            work/stage/MANIFIESTO-HASHES.json
+          if-no-files-found: ignore
