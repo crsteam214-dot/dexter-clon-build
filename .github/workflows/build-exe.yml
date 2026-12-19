@@ -37,7 +37,7 @@ jobs:
       - name: Verificar arranque (backend embebido + frontend)
         shell: pwsh
         run: |
-          $stage = "work\stage"
+          $stage = Join-Path $PWD "work\stage"
           $back = Start-Process "$stage\python\python.exe" -ArgumentList "$stage\backend\server.py","--port","18080","--db","$env:RUNNER_TEMP\stage.db" -WorkingDirectory "$stage\backend" -PassThru -RedirectStandardOutput stage-backend.log -RedirectStandardError stage-backend.err
           $ok = $false
           for ($i=0; $i -lt 60; $i++) {
