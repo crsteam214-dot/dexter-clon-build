@@ -132,6 +132,7 @@ def _strict_auth():
         if os.environ.get("DEXTER_CLON_DEV") == "1" and os.environ.get("STRICT_AUTH") != "1":
             _STRICT_AUTH = False
         else:
+            sys.path.insert(0, str(ROOT))
             from auth.auth_strict import StrictAuth
             _STRICT_AUTH = StrictAuth.from_files()
     return _STRICT_AUTH or None
