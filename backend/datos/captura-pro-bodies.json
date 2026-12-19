@@ -1,0 +1,2616 @@
+{
+ "B01": {
+  "ok": true,
+  "user": {
+   "moderai_user_id": "{{UUID_USER}}",
+   "twitch_login": null,
+   "twitch_user_id": null,
+   "twitch_token_status": null,
+   "twitch_token_error": null,
+   "twitch_needs_reconnect": false,
+   "twitch_missing_scopes": [],
+   "twitch_missing_features": [],
+   "twitch_scope_prompt": false,
+   "kick_user_id": null,
+   "kick_slug": null,
+   "kick_username": null,
+   "kick_token_status": null,
+   "kick_needs_reconnect": false,
+   "google_offered": false,
+   "streamer_profile": {
+    "style": {},
+    "version": 1,
+    "identity": {},
+    "patterns": {},
+    "safe_lore": [],
+    "boundaries": {
+     "taboo_topics": []
+    },
+    "preferences": {}
+   },
+   "community_profile": {
+    "memes": [],
+    "rituals": [],
+    "version": 1,
+    "humor_taste": {},
+    "vibe_baseline": {},
+    "engagement_triggers": [],
+    "moderation_sensitivity": {}
+   },
+   "onboarding_completed": true,
+   "onboarding_completed_at": "2026-12-06T18:58:55.409+00:00"
+  }
+ },
+ "B135": {
+  "ok": true,
+  "active": null,
+  "last_ended": null
+ },
+ "B139": {
+  "ok": true,
+  "active": null,
+  "last_ended": null
+ },
+ "B152": {
+  "ok": true,
+  "timers": []
+ },
+ "B76": {
+  "ok": true,
+  "scene_changed": false
+ },
+ "B75": {
+  "ok": true,
+  "changed": false
+ },
+ "B37": {
+  "ok": true,
+  "config": null
+ },
+ "B175": {
+  "ok": true
+ },
+ "B49": {
+  "ok": true,
+  "rules": []
+ },
+ "B226": {
+  "ok": true,
+  "notes": []
+ },
+ "B126": {
+  "ok": true,
+  "entries": []
+ },
+ "B253": {
+  "ok": true,
+  "designs": []
+ },
+ "B254": {
+  "ok": true,
+  "overlays": []
+ },
+ "B231": {
+  "ok": true,
+  "tasks": []
+ },
+ "B142": {
+  "ok": true,
+  "reminders": []
+ },
+ "B20": {
+  "ok": true,
+  "playlists": []
+ },
+ "B217": {
+  "ok": true,
+  "commands": []
+ },
+ "B122": {
+  "ok": false,
+  "code": "not_connected",
+  "error": "Neither Twitch nor Kick is connected."
+ },
+ "B07": {
+  "ok": true,
+  "connections": [
+   {
+    "provider": "spotify",
+    "connected": false,
+    "status": "disconnected",
+    "account": null
+   },
+   {
+    "provider": "google",
+    "connected": false,
+    "status": "disconnected",
+    "account": null
+   }
+  ]
+ },
+ "B08": {
+  "ok": true,
+  "integrations": [
+   {
+    "integration": "twitch",
+    "enabled": true,
+    "connected": false,
+    "available": false
+   },
+   {
+    "integration": "obs",
+    "enabled": true,
+    "connected": false,
+    "available": true
+   },
+   {
+    "integration": "telegram",
+    "enabled": true,
+    "connected": false,
+    "available": false
+   },
+   {
+    "integration": "discord",
+    "enabled": true,
+    "connected": false,
+    "available": false
+   },
+   {
+    "integration": "spotify",
+    "enabled": true,
+    "connected": false,
+    "available": false
+   },
+   {
+    "integration": "google",
+    "enabled": true,
+    "connected": false,
+    "available": false
+   },
+   {
+    "integration": "kick",
+    "enabled": true,
+    "connected": false,
+    "available": false
+   }
+  ]
+ },
+ "B85": {
+  "ok": true,
+  "status": {
+   "connected": false,
+   "status": "disconnected",
+   "guild_id": null,
+   "guild_name": null,
+   "channel_id": null,
+   "channel_name": null,
+   "can_post": null,
+   "fix_url": null,
+   "last_error": null
+  }
+ },
+ "B82": {
+  "ok": true,
+  "connected": false,
+  "channel": null
+ },
+ "B214": {
+  "ok": true,
+  "live": false,
+  "stream_id": null,
+  "started_at": null,
+  "title": null,
+  "category": null,
+  "server_now": "{{NOW_ISO}}",
+  "state_at": "{{NOW_ISO}}",
+  "viewers": null,
+  "viewers_at": null,
+  "peak_viewers": null,
+  "platform": null,
+  "streams": []
+ },
+ "B47": {
+  "ok": true,
+  "available": true,
+  "personality": "npc",
+  "session_id": "{{UUID_SESSION}}",
+  "features": [
+   {
+    "user_id": "{{UUID_CHAT_USER}}",
+    "feature": "reading",
+    "broadcaster_id": "",
+    "revision": 0,
+    "generation": 0,
+    "config": {
+     "ask_streamer": true,
+     "ask_streamer_when": "",
+     "stream_warnings": true,
+     "mode": "selected",
+     "paused": false,
+     "enabled": false,
+     "live_only": true,
+     "instructions": "",
+     "speak_replies": false
+    },
+    "override": null,
+    "engine_owner": "v2",
+    "updated_at": "2026-12-06T18:54:48.467991+00:00",
+    "effective": {
+     "ask_streamer": true,
+     "ask_streamer_when": "",
+     "stream_warnings": true,
+     "mode": "selected",
+     "paused": false,
+     "enabled": false,
+     "live_only": true,
+     "instructions": "",
+     "speak_replies": false
+    },
+    "scope": "persistent",
+    "status": "off",
+    "unavailable_reason": "twitch_disconnected",
+    "legacy_rules": []
+   },
+   {
+    "user_id": "{{UUID_CHAT_USER}}",
+    "feature": "replies",
+    "broadcaster_id": "",
+    "revision": 0,
+    "generation": 1,
+    "config": {
+     "ask_streamer": true,
+     "ask_streamer_when": "",
+     "stream_warnings": true,
+     "mode": "selected",
+     "paused": false,
+     "enabled": false,
+     "live_only": true,
+     "instructions": "",
+     "speak_replies": false
+    },
+    "override": null,
+    "engine_owner": "v2",
+    "updated_at": "2026-12-06T18:54:59.652818+00:00",
+    "effective": {
+     "ask_streamer": true,
+     "ask_streamer_when": "",
+     "stream_warnings": true,
+     "mode": "selected",
+     "paused": false,
+     "enabled": false,
+     "live_only": true,
+     "instructions": "",
+     "speak_replies": false
+    },
+    "scope": "persistent",
+    "status": "off",
+    "unavailable_reason": "twitch_disconnected",
+    "legacy_rules": []
+   }
+  ]
+ },
+ "B125": {
+  "ok": true,
+  "items": [
+   {
+    "key": "moderation",
+    "state": "off",
+    "on_count": 0,
+    "total_count": 6
+   },
+   {
+    "key": "replies",
+    "state": "off",
+    "on_count": null,
+    "total_count": null
+   },
+   {
+    "key": "read_aloud",
+    "state": "off",
+    "on_count": null,
+    "total_count": null
+   },
+   {
+    "key": "commands",
+    "state": "off",
+    "on_count": 0,
+    "total_count": 0
+   },
+   {
+    "key": "timers",
+    "state": "off",
+    "on_count": 0,
+    "total_count": 0
+   },
+   {
+    "key": "workflows",
+    "state": "off",
+    "on_count": 0,
+    "total_count": 1
+   },
+   {
+    "key": "reminders",
+    "state": "off",
+    "on_count": 0,
+    "total_count": 0
+   }
+  ],
+  "generated_at": "{{NOW_ISO}}"
+ },
+ "B74": {
+  "ok": true,
+  "app_count": 262,
+  "captured_at": "{{NOW_ISO}}"
+ },
+ "B174": {
+  "ok": true,
+  "summary": ""
+ },
+ "B190": {
+  "ok": true,
+  "enabled": true,
+  "invite_discount": true,
+  "code": "DEXMEDIA",
+  "link": "https://dextercopilot.ai/r/DEXMEDIA",
+  "message": "I use Dexter as my AI sidekick on stream. Get 30% off your first month with my code DEXMEDIA: https://dextercopilot.ai/r/DEXMEDIA",
+  "command_reply": "Get 30% off Dexter, the AI sidekick I stream with! Code DEXMEDIA → https://dextercopilot.ai/r/DEXMEDIA (I get free Dexter if you join)",
+  "timer_message": "Like what Dexter does on my stream? Get 30% off your first month with my code DEXMEDIA: https://dextercopilot.ai/r/DEXMEDIA (I get free Dexter if you join)",
+  "chat": {
+   "command_on": false,
+   "command": "!dexter",
+   "command_conflict": false,
+   "timer_on": false,
+   "timer_minutes": 30,
+   "timer_text": null
+  },
+  "my_tier": "free",
+  "has_paid": false,
+  "friend_percent_off": 30,
+  "boxes": [
+   {
+    "friend_plan": "standard",
+    "friend_price_usd": 24,
+    "friend_first_price_usd": 16.8,
+    "reward": {
+     "a": {
+      "kind": "free_months",
+      "plan": "standard",
+      "months": 1,
+      "text": "1 free month of Standard"
+     },
+     "b": null
+    }
+   },
+   {
+    "friend_plan": "pro",
+    "friend_price_usd": 54,
+    "friend_first_price_usd": 37.8,
+    "reward": {
+     "a": {
+      "kind": "free_months",
+      "plan": "standard",
+      "months": 2,
+      "text": "2 free months of Standard"
+     },
+     "b": {
+      "kind": "upgrade",
+      "plan": "pro",
+      "months": 1,
+      "text": "A month of Pro"
+     }
+    }
+   },
+   {
+    "friend_plan": "max",
+    "friend_price_usd": 180,
+    "friend_first_price_usd": 126,
+    "reward": {
+     "a": {
+      "kind": "free_months",
+      "plan": "standard",
+      "months": 5,
+      "text": "5 free months of Standard"
+     },
+     "b": {
+      "kind": "upgrade",
+      "plan": "max",
+      "months": 1,
+      "text": "A month of MAX"
+     }
+    }
+   }
+  ],
+  "friends": [],
+  "new_rewards": [],
+  "totals": {
+   "paid_friends": 0,
+   "free_months": 0,
+   "usd_off": 0
+  },
+  "next_bill_at": null,
+  "earning": {
+   "threshold": 5,
+   "eligible": false,
+   "member": false,
+   "email": null
+  },
+  "invited_by": null,
+  "suggested_invite": null
+ },
+ "B172": {
+  "ok": true,
+  "settings": {
+   "version": 1,
+   "updated_at": "{{NOW_ISO}}",
+   "reply_length": "short",
+   "personality": "npc",
+   "humor_level": 1,
+   "proactive_enabled": false,
+   "ui_language": "en",
+   "spoken_language": null,
+   "platform_routing": {},
+   "notes": ""
+  }
+ },
+ "B33": {
+  "ok": true,
+  "platform": null,
+  "platforms_connected": [],
+  "channel": {
+   "broadcaster_id": null,
+   "channel_name": "No channel connected",
+   "current_followers": null,
+   "first_recorded_date": null
+  },
+  "chart": {
+   "from": "{{TODAY_MINUS_6}}",
+   "to": "{{TODAY}}",
+   "points": []
+  },
+  "general_insights": {
+   "followers_gained": null,
+   "avg_live_viewers": 0,
+   "max_live_viewers": 0,
+   "total_streams": 0,
+   "total_hours_streamed": 0,
+   "longest_stream_seconds": 0,
+   "avg_stream_length_seconds": 0
+  },
+  "chat_insights": {
+   "total_chat_messages": 0,
+   "unique_chatters": 0,
+   "avg_chat_activity": 0,
+   "peak_chat_activity": 0,
+   "avg_chat_vibe": null,
+   "avg_chat_sentiment": null
+  },
+  "category_insights": []
+ },
+ "B34": {
+  "ok": true,
+  "platform": null,
+  "platforms_connected": [],
+  "streams": []
+ },
+ "B221": {
+  "ok": true,
+  "placeholders": [
+   {
+    "tag": "user",
+    "description": "The viewer who used the command",
+    "scope": null,
+    "example": "{user}",
+    "category": "viewer",
+    "sample": "cool_viewer"
+   },
+   {
+    "tag": "user.name",
+    "description": "Same as {user}",
+    "scope": null,
+    "example": "{user.name}",
+    "category": "viewer",
+    "sample": "cool_viewer"
+   },
+   {
+    "tag": "touser",
+    "description": "The name typed after the command, or the viewer if they typed nothing",
+    "scope": null,
+    "example": "{touser}",
+    "category": "viewer",
+    "sample": "friendly_viewer"
+   },
+   {
+    "tag": "touser.link",
+    "description": "A link to that person's channel: twitch.tv in Twitch chat, kick.com in Kick chat",
+    "scope": null,
+    "example": "{touser.link}",
+    "category": "viewer",
+    "sample": "twitch.tv/friendly_viewer"
+   },
+   {
+    "tag": "args",
+    "description": "Everything typed after the command. {args:1} picks just the first word",
+    "scope": null,
+    "example": "{args}",
+    "category": "viewer",
+    "sample": "@friendly_viewer hello"
+   },
+   {
+    "tag": "channel",
+    "description": "Your channel name",
+    "scope": null,
+    "example": "{channel}",
+    "category": "stream",
+    "sample": "your_channel"
+   },
+   {
+    "tag": "invitecode",
+    "description": "Your invite code: friends get 30% off their first month",
+    "scope": null,
+    "example": "{invitecode}",
+    "category": "stream",
+    "sample": "DEXYOURNAME"
+   },
+   {
+    "tag": "invitelink",
+    "description": "Your invite link: friends get 30% off their first month",
+    "scope": null,
+    "example": "{invitelink}",
+    "category": "stream",
+    "sample": "dextercopilot.ai/r/DEXYOURNAME"
+   },
+   {
+    "tag": "channel.name",
+    "description": "Same as {channel}",
+    "scope": null,
+    "example": "{channel.name}",
+    "category": "stream",
+    "sample": "your_channel"
+   },
+   {
+    "tag": "title",
+    "description": "Your current stream title",
+    "scope": null,
+    "example": "{title}",
+    "category": "stream",
+    "sample": "ranked grind to champ"
+   },
+   {
+    "tag": "game",
+    "description": "The category you are streaming",
+    "scope": null,
+    "example": "{game}",
+    "category": "stream",
+    "sample": "Rocket League"
+   },
+   {
+    "tag": "viewers",
+    "description": "Current viewer count",
+    "scope": null,
+    "example": "{viewers}",
+    "category": "stream",
+    "sample": "87"
+   },
+   {
+    "tag": "followers",
+    "description": "Your total follower count (Twitch only; Dexter can't read one on Kick yet)",
+    "scope": null,
+    "example": "{followers}",
+    "category": "stream",
+    "sample": "2431",
+    "unavailable_on": [
+     "kick"
+    ]
+   },
+   {
+    "tag": "followage",
+    "description": "How long the viewer has followed you (Twitch only)",
+    "scope": "moderator:read:followers",
+    "example": "{followage}",
+    "category": "viewer",
+    "sample": "1 year 1 month",
+    "unavailable_on": [
+     "kick"
+    ]
+   },
+   {
+    "tag": "streamtime",
+    "description": "How long you have been live, or an offline notice",
+    "scope": null,
+    "example": "{streamtime}",
+    "category": "stream",
+    "sample": "2 hours 34 minutes"
+   },
+   {
+    "tag": "subcount",
+    "description": "Your current subscriber count (Twitch only)",
+    "scope": "channel:read:subscriptions",
+    "example": "{subcount}",
+    "category": "stream",
+    "sample": "128",
+    "unavailable_on": [
+     "kick"
+    ]
+   },
+   {
+    "tag": "viewtime",
+    "description": "How long the viewer has watched, tracked by Dexter",
+    "scope": null,
+    "example": "{viewtime}",
+    "category": "viewer",
+    "sample": "5 hours 12 minutes"
+   },
+   {
+    "tag": "watchrank",
+    "description": "The viewer's place on your watch-time leaderboard",
+    "scope": null,
+    "example": "{watchrank}",
+    "category": "viewer",
+    "sample": "3rd"
+   },
+   {
+    "tag": "topwatcher",
+    "description": "The viewer with the most watch time on your channel",
+    "scope": null,
+    "example": "{topwatcher}",
+    "category": "viewer",
+    "sample": "loyal_lurker"
+   },
+   {
+    "tag": "bitrate",
+    "description": "Your live encoder bitrate right now, from OBS",
+    "scope": null,
+    "example": "{bitrate}",
+    "category": "stream",
+    "sample": "6000"
+   },
+   {
+    "tag": "fps",
+    "description": "Your live frame rate right now, from OBS",
+    "scope": null,
+    "example": "{fps}",
+    "category": "stream",
+    "sample": "60"
+   },
+   {
+    "tag": "dropped",
+    "description": "Percentage of frames dropped right now, from OBS",
+    "scope": null,
+    "example": "{dropped}",
+    "category": "stream",
+    "sample": "0.0%"
+   },
+   {
+    "tag": "count",
+    "description": "How many times this command has been used",
+    "scope": null,
+    "example": "{count}",
+    "category": "fun",
+    "sample": "42"
+   },
+   {
+    "tag": "time",
+    "description": "Current time. Add a timezone to override UTC",
+    "scope": null,
+    "example": "{time: America/New_York}",
+    "category": "time",
+    "sample": "3:45 PM UTC"
+   },
+   {
+    "tag": "date",
+    "description": "Current date. Add a timezone to override UTC",
+    "scope": null,
+    "example": "{date}",
+    "category": "time",
+    "sample": "Jul 25, 2026"
+   },
+   {
+    "tag": "8ball",
+    "description": "A random magic 8-ball answer",
+    "scope": null,
+    "example": "{8ball}",
+    "category": "fun",
+    "sample": "Signs point to yes."
+   },
+   {
+    "tag": "meme",
+    "description": "A random one-line joke — a fixed list, not a real image or AI-generated",
+    "scope": null,
+    "example": "{meme}",
+    "category": "fun",
+    "sample": "This is fine. 🔥🐶🔥"
+   },
+   {
+    "tag": "random.choice",
+    "description": "Picks one of the comma-separated options",
+    "scope": null,
+    "example": "{random.choice: heads, tails}",
+    "category": "fun",
+    "sample": "heads"
+   },
+   {
+    "tag": "random.number",
+    "description": "A random whole number in the range you give",
+    "scope": null,
+    "example": "{random.number: 1-100}",
+    "category": "fun",
+    "sample": "42"
+   },
+   {
+    "tag": "tracker",
+    "description": "Live competitive rank for a player. Viewers type the game and username after the command, or name the game here so they only type a username",
+    "scope": null,
+    "example": "{tracker}",
+    "category": "competitive",
+    "sample": "Alex123 is Grand Champion I in Rocket League."
+   }
+  ],
+  "limits": {
+   "max_commands": 100,
+   "max_response_length": 400,
+   "max_aliases": 5,
+   "max_command_length": 40
+  }
+ },
+ "B162": {
+  "ok": true,
+  "workflows": [
+   {
+    "id": "{{UUID_WORKFLOW}}",
+    "user_id": "{{UUID_CHAT_USER}}",
+    "name": "prep my stream",
+    "description": "Everything you open before going live, in one go.",
+    "trigger_type": "voice_phrase",
+    "trigger_phrase": "prep my stream",
+    "trigger_phrase_normalized": "prep my stream",
+    "enabled": false,
+    "steps": [
+     {
+      "id": "onboarding-steam-1",
+      "params": {
+       "app": "Steam",
+       "actions": [
+        {
+         "action": "open_app"
+        }
+       ]
+      },
+      "on_error": "continue",
+      "capability_id": "desktop.control_app",
+      "capability_version": 1
+     },
+     {
+      "id": "onboarding-music-2",
+      "params": {
+       "control": {
+        "query": "lofi chill stream music",
+        "action": "play",
+        "provider": "built_in",
+        "volume_percent": 20
+       }
+      },
+      "on_error": "continue",
+      "capability_id": "music.control",
+      "capability_version": 1
+     }
+    ],
+    "schema_version": 1,
+    "revision": 1,
+    "risk_level": "medium",
+    "privileged_actions_acknowledged": false,
+    "created_at": "2026-12-06T18:56:05.14+00:00",
+    "updated_at": "2026-12-06T18:56:05.14+00:00",
+    "trigger_event": null,
+    "trigger_event_config": {},
+    "cooldown_seconds": 60,
+    "trigger_last_fired_at": null,
+    "execution_device_id": null
+   }
+  ]
+ },
+ "B169": {
+  "ok": true,
+  "capabilities": [
+   {
+    "version": 1,
+    "risk": "low",
+    "confirmation": "none",
+    "default_on_error": "stop",
+    "timeout_ms": 121000,
+    "fields": [
+     {
+      "key": "duration_ms",
+      "label": "Duration (milliseconds)",
+      "type": "number",
+      "required": true,
+      "min": 100,
+      "max": 120000,
+      "step": 100,
+      "default": 1000
+     }
+    ],
+    "id": "workflow.delay",
+    "category": "Others",
+    "label": "Wait",
+    "description": "Pause before running the next step.",
+    "executor": "desktop"
+   },
+   {
+    "version": 1,
+    "risk": "medium",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 60000,
+    "fields": [
+     {
+      "key": "app",
+      "label": "Application",
+      "type": "app",
+      "required": true,
+      "placeholder": "OBS Studio"
+     },
+     {
+      "key": "actions",
+      "label": "Application actions",
+      "type": "app_control",
+      "required": true,
+      "help": "These operations run from top to bottom as one routine action."
+     }
+    ],
+    "id": "desktop.control_app",
+    "category": "Apps & windows",
+    "label": "Control an application",
+    "description": "Choose one application, then run several window actions on it in order.",
+    "executor": "desktop"
+   },
+   {
+    "version": 1,
+    "risk": "low",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 60000,
+    "fields": [
+     {
+      "key": "text",
+      "label": "Text",
+      "type": "textarea",
+      "required": true,
+      "placeholder": "We are live!"
+     }
+    ],
+    "id": "dexter.speak",
+    "category": "Others",
+    "label": "Dexter says",
+    "description": "Speak exact saved text through Grok Voice after the routine finishes.",
+    "executor": "desktop"
+   },
+   {
+    "version": 1,
+    "risk": "low",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 15000,
+    "fields": [
+     {
+      "key": "text",
+      "label": "Notification",
+      "type": "textarea",
+      "required": true
+     }
+    ],
+    "id": "dexter.notify",
+    "category": "Others",
+    "label": "Show notification",
+    "description": "Show an in-app Dexter notification.",
+    "executor": "desktop",
+    "editor_hidden": true
+   },
+   {
+    "version": 1,
+    "risk": "low",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 15000,
+    "fields": [
+     {
+      "key": "app",
+      "label": "Application",
+      "type": "app",
+      "required": true,
+      "placeholder": "OBS Studio"
+     }
+    ],
+    "id": "desktop.open_app",
+    "category": "Apps & windows",
+    "label": "Open application",
+    "description": "Open or focus an installed application.",
+    "executor": "desktop",
+    "editor_hidden": true
+   },
+   {
+    "version": 1,
+    "risk": "medium",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 15000,
+    "fields": [
+     {
+      "key": "app",
+      "label": "Application",
+      "type": "app",
+      "required": true,
+      "placeholder": "OBS Studio"
+     }
+    ],
+    "id": "desktop.close_app",
+    "category": "Apps & windows",
+    "label": "Close application",
+    "description": "Close a running application.",
+    "executor": "desktop",
+    "editor_hidden": true
+   },
+   {
+    "version": 1,
+    "risk": "low",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 15000,
+    "fields": [
+     {
+      "key": "app",
+      "label": "Application",
+      "type": "app",
+      "required": true,
+      "placeholder": "OBS Studio"
+     }
+    ],
+    "id": "desktop.hide_app",
+    "category": "Apps & windows",
+    "label": "Hide application",
+    "description": "Hide a running application.",
+    "executor": "desktop",
+    "editor_hidden": true
+   },
+   {
+    "version": 1,
+    "risk": "low",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 15000,
+    "fields": [
+     {
+      "key": "app",
+      "label": "Application",
+      "type": "app",
+      "required": true,
+      "placeholder": "OBS Studio"
+     }
+    ],
+    "id": "desktop.show_app",
+    "category": "Apps & windows",
+    "label": "Show application",
+    "description": "Bring an application to the front.",
+    "executor": "desktop",
+    "editor_hidden": true
+   },
+   {
+    "version": 1,
+    "risk": "low",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 15000,
+    "fields": [
+     {
+      "key": "app",
+      "label": "Application",
+      "type": "app",
+      "required": true,
+      "placeholder": "OBS Studio"
+     }
+    ],
+    "id": "desktop.minimize_app",
+    "category": "Apps & windows",
+    "label": "Minimize application",
+    "description": "Send an application to the taskbar.",
+    "executor": "desktop",
+    "editor_hidden": true
+   },
+   {
+    "version": 1,
+    "risk": "low",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 15000,
+    "fields": [
+     {
+      "key": "app",
+      "label": "Application",
+      "type": "app",
+      "required": true,
+      "placeholder": "OBS Studio"
+     }
+    ],
+    "id": "desktop.maximize_app",
+    "category": "Apps & windows",
+    "label": "Maximize application",
+    "description": "Fill the application window on its monitor.",
+    "executor": "desktop",
+    "editor_hidden": true
+   },
+   {
+    "version": 1,
+    "risk": "low",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 15000,
+    "fields": [
+     {
+      "key": "app",
+      "label": "Application",
+      "type": "app",
+      "required": true,
+      "placeholder": "OBS Studio"
+     }
+    ],
+    "id": "desktop.restore_app",
+    "category": "Apps & windows",
+    "label": "Restore application",
+    "description": "Restore the application window.",
+    "executor": "desktop",
+    "editor_hidden": true
+   },
+   {
+    "version": 1,
+    "risk": "low",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 15000,
+    "fields": [
+     {
+      "key": "app",
+      "label": "Application",
+      "type": "app",
+      "required": true
+     },
+     {
+      "key": "target",
+      "label": "Monitor",
+      "type": "select",
+      "required": true,
+      "default": "primary",
+      "options": [
+       {
+        "value": "left",
+        "label": "Left"
+       },
+       {
+        "value": "right",
+        "label": "Right"
+       },
+       {
+        "value": "primary",
+        "label": "Primary"
+       },
+       {
+        "value": "next",
+        "label": "Next"
+       }
+      ]
+     }
+    ],
+    "id": "desktop.move_app",
+    "category": "Apps & windows",
+    "label": "Move application to monitor",
+    "description": "Move an application window to another monitor.",
+    "executor": "desktop",
+    "editor_hidden": true
+   },
+   {
+    "version": 1,
+    "risk": "low",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 15000,
+    "fields": [
+     {
+      "key": "app",
+      "label": "Application",
+      "type": "app",
+      "required": true
+     },
+     {
+      "key": "position",
+      "label": "Position",
+      "type": "select",
+      "required": true,
+      "default": "left",
+      "options": [
+       {
+        "value": "left",
+        "label": "left"
+       },
+       {
+        "value": "right",
+        "label": "right"
+       },
+       {
+        "value": "top",
+        "label": "top"
+       },
+       {
+        "value": "bottom",
+        "label": "bottom"
+       },
+       {
+        "value": "top_left",
+        "label": "top left"
+       },
+       {
+        "value": "top_right",
+        "label": "top right"
+       },
+       {
+        "value": "bottom_left",
+        "label": "bottom left"
+       },
+       {
+        "value": "bottom_right",
+        "label": "bottom right"
+       }
+      ]
+     },
+     {
+      "key": "monitor",
+      "label": "Monitor",
+      "type": "select",
+      "required": true,
+      "default": "primary",
+      "options": [
+       {
+        "value": "primary",
+        "label": "Primary"
+       },
+       {
+        "value": "left",
+        "label": "Left"
+       },
+       {
+        "value": "right",
+        "label": "Right"
+       },
+       {
+        "value": "next",
+        "label": "Next"
+       }
+      ]
+     }
+    ],
+    "id": "desktop.snap_app",
+    "category": "Apps & windows",
+    "label": "Snap application",
+    "description": "Snap an application to a half or quadrant of a monitor.",
+    "executor": "desktop",
+    "editor_hidden": true
+   },
+   {
+    "version": 1,
+    "risk": "low",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 15000,
+    "fields": [
+     {
+      "key": "app",
+      "label": "Application",
+      "type": "app",
+      "required": true
+     },
+     {
+      "key": "direction",
+      "label": "Direction",
+      "type": "select",
+      "required": true,
+      "default": "larger",
+      "options": [
+       {
+        "value": "larger",
+        "label": "Larger"
+       },
+       {
+        "value": "smaller",
+        "label": "Smaller"
+       }
+      ]
+     }
+    ],
+    "id": "desktop.resize_app",
+    "category": "Apps & windows",
+    "label": "Resize application",
+    "description": "Make an application window smaller or larger.",
+    "executor": "desktop",
+    "editor_hidden": true
+   },
+   {
+    "version": 1,
+    "risk": "low",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 15000,
+    "fields": [],
+    "id": "desktop.dnd_on",
+    "category": "Others",
+    "label": "Enable Do Not Disturb",
+    "description": "Enable the operating system's Do Not Disturb mode.",
+    "executor": "desktop",
+    "editor_hidden": true
+   },
+   {
+    "version": 1,
+    "risk": "low",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 15000,
+    "fields": [],
+    "id": "desktop.dnd_off",
+    "category": "Others",
+    "label": "Disable Do Not Disturb",
+    "description": "Disable the operating system's Do Not Disturb mode.",
+    "executor": "desktop",
+    "editor_hidden": true
+   },
+   {
+    "version": 1,
+    "risk": "low",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 15000,
+    "fields": [
+     {
+      "key": "mode",
+      "label": "Do Not Disturb",
+      "type": "select",
+      "required": true,
+      "default": "on",
+      "options": [
+       {
+        "value": "on",
+        "label": "Turn on"
+       },
+       {
+        "value": "off",
+        "label": "Turn off"
+       }
+      ]
+     }
+    ],
+    "id": "desktop.set_dnd",
+    "category": "Others",
+    "label": "Set Do Not Disturb",
+    "description": "Turn the operating system's Do Not Disturb mode on or off.",
+    "executor": "desktop"
+   },
+   {
+    "version": 1,
+    "risk": "high",
+    "confirmation": "approve_on_save",
+    "default_on_error": "stop",
+    "timeout_ms": 15000,
+    "fields": [],
+    "id": "desktop.lock_screen",
+    "category": "Others",
+    "label": "Lock screen",
+    "description": "Lock the computer immediately.",
+    "executor": "desktop"
+   },
+   {
+    "version": 1,
+    "risk": "medium",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 15000,
+    "fields": [
+     {
+      "key": "text",
+      "label": "Clipboard text",
+      "type": "textarea",
+      "required": true
+     }
+    ],
+    "id": "desktop.clipboard_write",
+    "category": "Others",
+    "label": "Write to clipboard",
+    "description": "Replace the current clipboard text.",
+    "executor": "desktop",
+    "editor_hidden": true
+   },
+   {
+    "version": 1,
+    "risk": "low",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 15000,
+    "fields": [],
+    "id": "desktop.screenshot_save",
+    "category": "Others",
+    "label": "Save screenshot",
+    "description": "Save a screenshot of the current desktop.",
+    "executor": "desktop",
+    "editor_hidden": true
+   },
+   {
+    "version": 1,
+    "risk": "medium",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 15000,
+    "fields": [
+     {
+      "key": "url",
+      "label": "Website",
+      "type": "text",
+      "required": true,
+      "placeholder": "youtube.com",
+      "help": "HTTPS is added automatically when you omit it."
+     }
+    ],
+    "id": "web.open_url",
+    "category": "Web",
+    "label": "Open web page",
+    "description": "Open an HTTP or HTTPS address in the default browser.",
+    "executor": "desktop"
+   },
+   {
+    "version": 1,
+    "risk": "medium",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 45000,
+    "fields": [
+     {
+      "key": "browser_actions",
+      "label": "Browser window",
+      "type": "browser_control",
+      "help": "The page always opens in your OS default browser. Window placement is best-effort if Dexter can identify that browser."
+     }
+    ],
+    "id": "web.open_my_twitch_channel",
+    "category": "Twitch",
+    "label": "Open my Twitch channel",
+    "description": "Open your Twitch channel in the default browser and optionally arrange that browser window.",
+    "executor": "desktop"
+   },
+   {
+    "version": 1,
+    "risk": "low",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 60000,
+    "fields": [
+     {
+      "key": "window_actions",
+      "label": "OBS window",
+      "type": "window_control",
+      "help": "Runs once OBS is open, from top to bottom."
+     }
+    ],
+    "id": "obs.open",
+    "category": "OBS",
+    "label": "Open OBS Studio",
+    "description": "Open OBS Studio, or bring it to the front if it's already running, and optionally arrange its window.",
+    "executor": "desktop"
+   },
+   {
+    "version": 1,
+    "risk": "low",
+    "confirmation": "none",
+    "default_on_error": "stop",
+    "timeout_ms": 45000,
+    "fields": [
+     {
+      "key": "scene",
+      "label": "Scene",
+      "type": "obs_scene",
+      "required": true,
+      "help": "Choose a live OBS scene when available. Dexter also stores its UUID so renames can be followed."
+     }
+    ],
+    "id": "obs.switch_scene",
+    "category": "OBS",
+    "label": "Switch scene",
+    "description": "Switch the current OBS program scene.",
+    "executor": "desktop"
+   },
+   {
+    "version": 1,
+    "risk": "low",
+    "confirmation": "none",
+    "default_on_error": "stop",
+    "timeout_ms": 45000,
+    "fields": [
+     {
+      "key": "scene",
+      "label": "Scene",
+      "type": "obs_scene",
+      "required": true
+     },
+     {
+      "key": "source",
+      "label": "Source",
+      "type": "obs_source",
+      "required": true
+     },
+     {
+      "key": "visible",
+      "label": "Visible",
+      "type": "boolean",
+      "default": true
+     }
+    ],
+    "id": "obs.set_source_visibility",
+    "category": "OBS",
+    "label": "Show or hide source",
+    "description": "Set an OBS source's visibility in a scene.",
+    "executor": "desktop"
+   },
+   {
+    "version": 1,
+    "risk": "low",
+    "confirmation": "none",
+    "default_on_error": "stop",
+    "timeout_ms": 45000,
+    "fields": [
+     {
+      "key": "source",
+      "label": "Audio input",
+      "type": "obs_source",
+      "required": true
+     },
+     {
+      "key": "muted",
+      "label": "Muted",
+      "type": "boolean",
+      "default": true
+     }
+    ],
+    "id": "obs.set_audio_muted",
+    "category": "OBS",
+    "label": "Mute or unmute audio",
+    "description": "Set the mute state of an OBS audio input.",
+    "executor": "desktop"
+   },
+   {
+    "version": 1,
+    "risk": "high",
+    "confirmation": "approve_on_save",
+    "default_on_error": "stop",
+    "timeout_ms": 45000,
+    "fields": [],
+    "id": "obs.start_streaming",
+    "category": "OBS",
+    "label": "Start streaming",
+    "description": "Start the OBS stream output.",
+    "executor": "desktop"
+   },
+   {
+    "version": 1,
+    "risk": "high",
+    "confirmation": "approve_on_save",
+    "default_on_error": "stop",
+    "timeout_ms": 45000,
+    "fields": [],
+    "id": "obs.stop_streaming",
+    "category": "OBS",
+    "label": "Stop streaming",
+    "description": "Stop the OBS stream output.",
+    "executor": "desktop"
+   },
+   {
+    "version": 1,
+    "risk": "medium",
+    "confirmation": "none",
+    "default_on_error": "stop",
+    "timeout_ms": 45000,
+    "fields": [],
+    "id": "obs.start_recording",
+    "category": "OBS",
+    "label": "Start recording",
+    "description": "Start OBS recording.",
+    "executor": "desktop"
+   },
+   {
+    "version": 1,
+    "risk": "medium",
+    "confirmation": "none",
+    "default_on_error": "stop",
+    "timeout_ms": 45000,
+    "fields": [],
+    "id": "obs.stop_recording",
+    "category": "OBS",
+    "label": "Stop recording",
+    "description": "Stop OBS recording.",
+    "executor": "desktop"
+   },
+   {
+    "version": 1,
+    "risk": "medium",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 60000,
+    "fields": [
+     {
+      "key": "control",
+      "label": "Music action",
+      "type": "music_control",
+      "required": true
+     }
+    ],
+    "id": "music.control",
+    "category": "Music",
+    "label": "Control music",
+    "description": "Play a song or playlist, queue a song, or control Dexter's built-in music player.",
+    "executor": "desktop"
+   },
+   {
+    "version": 1,
+    "risk": "low",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 15000,
+    "fields": [
+     {
+      "key": "query",
+      "label": "Song, artist, or vibe",
+      "type": "text",
+      "required": true
+     }
+    ],
+    "id": "music.play",
+    "category": "Music",
+    "label": "Play music",
+    "description": "Play music in Dexter's built-in music player.",
+    "executor": "desktop",
+    "editor_hidden": true
+   },
+   {
+    "version": 1,
+    "risk": "low",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 15000,
+    "fields": [],
+    "id": "music.pause",
+    "category": "Music",
+    "label": "Pause music",
+    "description": "Pause music in Dexter's built-in music player.",
+    "executor": "desktop",
+    "editor_hidden": true
+   },
+   {
+    "version": 1,
+    "risk": "low",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 15000,
+    "fields": [],
+    "id": "music.resume",
+    "category": "Music",
+    "label": "Resume music",
+    "description": "Resume music in Dexter's built-in music player.",
+    "executor": "desktop",
+    "editor_hidden": true
+   },
+   {
+    "version": 1,
+    "risk": "low",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 15000,
+    "fields": [],
+    "id": "music.stop",
+    "category": "Music",
+    "label": "Stop music",
+    "description": "Stop music in Dexter's built-in music player.",
+    "executor": "desktop",
+    "editor_hidden": true
+   },
+   {
+    "version": 1,
+    "risk": "low",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 15000,
+    "fields": [],
+    "id": "music.next",
+    "category": "Music",
+    "label": "Next track",
+    "description": "Next track in Dexter's built-in music player.",
+    "executor": "desktop",
+    "editor_hidden": true
+   },
+   {
+    "version": 1,
+    "risk": "low",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 15000,
+    "fields": [],
+    "id": "music.previous",
+    "category": "Music",
+    "label": "Previous track",
+    "description": "Previous track in Dexter's built-in music player.",
+    "executor": "desktop",
+    "editor_hidden": true
+   },
+   {
+    "version": 1,
+    "risk": "low",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 15000,
+    "fields": [
+     {
+      "key": "percent",
+      "label": "Volume",
+      "type": "number",
+      "required": true,
+      "min": 0,
+      "max": 100,
+      "default": 50
+     }
+    ],
+    "id": "music.set_volume",
+    "category": "Music",
+    "label": "Set music volume",
+    "description": "Set music volume in Dexter's built-in music player.",
+    "executor": "desktop",
+    "editor_hidden": true
+   },
+   {
+    "version": 1,
+    "risk": "low",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 15000,
+    "fields": [],
+    "id": "music.show_player",
+    "category": "Music",
+    "label": "Show music player",
+    "description": "Show music player in Dexter's built-in music player.",
+    "executor": "desktop",
+    "editor_hidden": true
+   },
+   {
+    "version": 1,
+    "risk": "medium",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 15000,
+    "fields": [
+     {
+      "key": "text",
+      "label": "Message",
+      "type": "textarea",
+      "required": true
+     }
+    ],
+    "id": "twitch.send_message",
+    "category": "Twitch",
+    "label": "Send chat message",
+    "description": "Post a message to the connected channel's chat (Twitch or Kick, following the chat routing rule).",
+    "executor": "backend"
+   },
+   {
+    "version": 1,
+    "risk": "medium",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 15000,
+    "fields": [
+     {
+      "key": "title",
+      "label": "Title",
+      "type": "text"
+     },
+     {
+      "key": "category_name",
+      "label": "Category",
+      "type": "text"
+     }
+    ],
+    "id": "twitch.update_info",
+    "category": "Twitch",
+    "label": "Update stream information",
+    "description": "Change the stream title and/or category on Twitch or Kick.",
+    "executor": "backend"
+   },
+   {
+    "version": 1,
+    "risk": "medium",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 15000,
+    "fields": [
+     {
+      "key": "settings",
+      "label": "Chat mode",
+      "type": "twitch_chat_settings",
+      "required": true
+     }
+    ],
+    "id": "twitch.chat_settings",
+    "category": "Twitch",
+    "label": "Chat settings",
+    "description": "Configure followers-only, emote-only, slow, or subscriber-only chat mode.",
+    "executor": "backend"
+   },
+   {
+    "version": 1,
+    "risk": "high",
+    "confirmation": "approve_on_save",
+    "default_on_error": "stop",
+    "timeout_ms": 15000,
+    "fields": [
+     {
+      "key": "raid",
+      "label": "Raid action",
+      "type": "twitch_raid",
+      "required": true
+     }
+    ],
+    "id": "twitch.raid",
+    "category": "Twitch",
+    "label": "Raid",
+    "description": "Start a raid to an exact Twitch channel or cancel the pending raid.",
+    "executor": "backend"
+   },
+   {
+    "version": 1,
+    "risk": "medium",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 15000,
+    "fields": [
+     {
+      "key": "enabled",
+      "label": "Enabled",
+      "type": "boolean",
+      "default": true
+     }
+    ],
+    "id": "twitch.emote_only",
+    "category": "Twitch",
+    "label": "Set emote-only mode",
+    "description": "Enable or disable emote-only chat.",
+    "editor_hidden": true,
+    "executor": "backend"
+   },
+   {
+    "version": 1,
+    "risk": "medium",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 15000,
+    "fields": [
+     {
+      "key": "enabled",
+      "label": "Enabled",
+      "type": "boolean",
+      "default": true
+     }
+    ],
+    "id": "twitch.sub_only",
+    "category": "Twitch",
+    "label": "Set subscriber-only mode",
+    "description": "Enable or disable subscriber-only chat.",
+    "editor_hidden": true,
+    "executor": "backend"
+   },
+   {
+    "version": 1,
+    "risk": "medium",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 15000,
+    "fields": [],
+    "id": "twitch.create_clip",
+    "category": "Twitch",
+    "label": "Create Twitch clip",
+    "description": "Create a clip from the current stream.",
+    "executor": "backend"
+   },
+   {
+    "version": 1,
+    "risk": "medium",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 15000,
+    "fields": [],
+    "id": "twitch.cancel_raid",
+    "category": "Twitch",
+    "label": "Cancel Twitch raid",
+    "description": "Cancel a pending channel raid.",
+    "editor_hidden": true,
+    "executor": "backend"
+   },
+   {
+    "version": 1,
+    "risk": "medium",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 15000,
+    "fields": [
+     {
+      "key": "keyword",
+      "label": "Keyword",
+      "type": "text",
+      "required": true,
+      "placeholder": "!join"
+     },
+     {
+      "key": "minutes",
+      "label": "Duration (minutes)",
+      "type": "number",
+      "min": 0.1,
+      "max": 1440,
+      "default": 5
+     },
+     {
+      "key": "winner_count",
+      "label": "Winners",
+      "type": "number",
+      "min": 1,
+      "max": 100,
+      "default": 1
+     }
+    ],
+    "id": "giveaways.start",
+    "category": "Giveaways",
+    "label": "Start giveaway",
+    "description": "Start a Twitch chat giveaway.",
+    "executor": "backend"
+   },
+   {
+    "version": 1,
+    "risk": "medium",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 15000,
+    "fields": [],
+    "id": "giveaways.stop",
+    "category": "Giveaways",
+    "label": "Stop giveaway",
+    "description": "Stop the active giveaway.",
+    "executor": "backend"
+   },
+   {
+    "version": 1,
+    "risk": "medium",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 15000,
+    "fields": [],
+    "id": "giveaways.reroll",
+    "category": "Giveaways",
+    "label": "Reroll giveaway",
+    "description": "Select another giveaway winner.",
+    "executor": "backend"
+   },
+   {
+    "version": 1,
+    "risk": "medium",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 15000,
+    "fields": [
+     {
+      "key": "mode",
+      "label": "Mode",
+      "type": "select",
+      "required": true,
+      "default": "extend_by",
+      "options": [
+       {
+        "value": "extend_by",
+        "label": "Extend by"
+       },
+       {
+        "value": "set_total",
+        "label": "Set total"
+       },
+       {
+        "value": "set_remaining",
+        "label": "Set remaining"
+       }
+      ]
+     },
+     {
+      "key": "minutes",
+      "label": "Minutes",
+      "type": "number",
+      "required": true,
+      "min": 0.1,
+      "max": 1440,
+      "default": 5
+     }
+    ],
+    "id": "giveaways.adjust_time",
+    "category": "Giveaways",
+    "label": "Adjust giveaway time",
+    "description": "Extend or replace the active giveaway duration.",
+    "executor": "backend"
+   },
+   {
+    "version": 1,
+    "risk": "medium",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 15000,
+    "fields": [
+     {
+      "key": "question",
+      "label": "Question",
+      "type": "text",
+      "required": true
+     },
+     {
+      "key": "options",
+      "label": "Options (one per line)",
+      "type": "textarea",
+      "required": true,
+      "help": "Enter at least two options, one per line."
+     },
+     {
+      "key": "minutes",
+      "label": "Duration (minutes)",
+      "type": "number",
+      "min": 0.1,
+      "max": 1440,
+      "default": 2
+     }
+    ],
+    "id": "polls.start",
+    "category": "Polls",
+    "label": "Start poll",
+    "description": "Start a Twitch chat poll.",
+    "executor": "backend"
+   },
+   {
+    "version": 1,
+    "risk": "medium",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 15000,
+    "fields": [],
+    "id": "polls.stop",
+    "category": "Polls",
+    "label": "Stop poll",
+    "description": "Stop the active poll.",
+    "executor": "backend"
+   },
+   {
+    "version": 1,
+    "risk": "low",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 15000,
+    "fields": [],
+    "id": "polls.results",
+    "category": "Polls",
+    "label": "Show poll results",
+    "description": "Post or report the current poll results.",
+    "executor": "backend"
+   },
+   {
+    "version": 1,
+    "risk": "medium",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 15000,
+    "fields": [
+     {
+      "key": "mode",
+      "label": "Mode",
+      "type": "select",
+      "required": true,
+      "default": "extend_by",
+      "options": [
+       {
+        "value": "extend_by",
+        "label": "Extend by"
+       },
+       {
+        "value": "set_total",
+        "label": "Set total"
+       },
+       {
+        "value": "set_remaining",
+        "label": "Set remaining"
+       }
+      ]
+     },
+     {
+      "key": "minutes",
+      "label": "Minutes",
+      "type": "number",
+      "required": true,
+      "min": 0.1,
+      "max": 1440,
+      "default": 2
+     }
+    ],
+    "id": "polls.adjust_time",
+    "category": "Polls",
+    "label": "Adjust poll time",
+    "description": "Extend or replace the active poll duration.",
+    "executor": "backend"
+   },
+   {
+    "version": 1,
+    "risk": "medium",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 15000,
+    "fields": [
+     {
+      "key": "name",
+      "label": "Name",
+      "type": "text"
+     },
+     {
+      "key": "message",
+      "label": "Message",
+      "type": "textarea",
+      "required": true
+     },
+     {
+      "key": "minutes",
+      "label": "Every (minutes)",
+      "type": "number",
+      "required": true,
+      "min": 0.1,
+      "max": 1440,
+      "default": 10
+     },
+     {
+      "key": "activate",
+      "label": "Start immediately",
+      "type": "boolean",
+      "default": true
+     },
+     {
+      "key": "only_when_live",
+      "label": "Only while live",
+      "type": "boolean",
+      "default": true
+     }
+    ],
+    "id": "timers.create",
+    "category": "Timers",
+    "label": "Create chat timer",
+    "description": "Create a recurring Twitch chat timer.",
+    "executor": "backend"
+   },
+   {
+    "version": 1,
+    "risk": "medium",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 15000,
+    "fields": [
+     {
+      "key": "name",
+      "label": "Timer",
+      "type": "timer",
+      "required": true,
+      "help": "The exact timer ID is saved too, so this keeps working if you rename it."
+     }
+    ],
+    "id": "timers.start",
+    "category": "Timers",
+    "label": "Start chat timer",
+    "description": "Start one of your saved chat timers.",
+    "executor": "backend"
+   },
+   {
+    "version": 1,
+    "risk": "medium",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 15000,
+    "fields": [
+     {
+      "key": "name",
+      "label": "Timer",
+      "type": "timer",
+      "required": true,
+      "help": "The exact timer ID is saved too, so this keeps working if you rename it."
+     }
+    ],
+    "id": "timers.stop",
+    "category": "Timers",
+    "label": "Stop chat timer",
+    "description": "Stop one of your saved chat timers.",
+    "executor": "backend"
+   },
+   {
+    "version": 1,
+    "risk": "low",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 15000,
+    "fields": [
+     {
+      "key": "enabled",
+      "label": "State",
+      "type": "boolean",
+      "default": true
+     }
+    ],
+    "id": "moderation.caps",
+    "category": "Moderation",
+    "label": "Caps moderation",
+    "description": "Turn moderation of excessive capitalization on or off.",
+    "executor": "backend"
+   },
+   {
+    "version": 1,
+    "risk": "low",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 15000,
+    "fields": [
+     {
+      "key": "enabled",
+      "label": "State",
+      "type": "boolean",
+      "default": true
+     }
+    ],
+    "id": "moderation.emotes",
+    "category": "Moderation",
+    "label": "Emotes moderation",
+    "description": "Turn moderation of excessive emotes on or off.",
+    "executor": "backend"
+   },
+   {
+    "version": 1,
+    "risk": "low",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 15000,
+    "fields": [
+     {
+      "key": "enabled",
+      "label": "State",
+      "type": "boolean",
+      "default": true
+     }
+    ],
+    "id": "moderation.symbols",
+    "category": "Moderation",
+    "label": "Symbols moderation",
+    "description": "Turn moderation of excessive symbols on or off.",
+    "executor": "backend"
+   },
+   {
+    "version": 1,
+    "risk": "low",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 15000,
+    "fields": [
+     {
+      "key": "enabled",
+      "label": "State",
+      "type": "boolean",
+      "default": true
+     }
+    ],
+    "id": "moderation.links",
+    "category": "Moderation",
+    "label": "Links moderation",
+    "description": "Turn moderation of links on or off.",
+    "executor": "backend"
+   },
+   {
+    "version": 1,
+    "risk": "low",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 15000,
+    "fields": [
+     {
+      "key": "enabled",
+      "label": "State",
+      "type": "boolean",
+      "default": true
+     }
+    ],
+    "id": "moderation.blacklist",
+    "category": "Moderation",
+    "label": "Blacklist moderation",
+    "description": "Turn moderation of the blacklist on or off.",
+    "executor": "backend"
+   },
+   {
+    "version": 1,
+    "risk": "low",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 15000,
+    "fields": [
+     {
+      "key": "enabled",
+      "label": "State",
+      "type": "boolean",
+      "default": true
+     }
+    ],
+    "id": "moderation.ai",
+    "category": "Moderation",
+    "label": "Dexter Mod",
+    "description": "Turn Dexter Mod on or off. Its instructions stay as they are.",
+    "executor": "backend"
+   },
+   {
+    "version": 1,
+    "risk": "low",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 45000,
+    "fields": [],
+    "id": "telegram.open",
+    "category": "Messages",
+    "label": "Open Telegram",
+    "description": "Open Telegram, or bring it to the front if it's already running.",
+    "executor": "desktop"
+   },
+   {
+    "version": 1,
+    "risk": "low",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 45000,
+    "fields": [],
+    "id": "discord.open",
+    "category": "Messages",
+    "label": "Open Discord",
+    "description": "Open Discord, or bring it to the front if it's already running.",
+    "executor": "desktop"
+   },
+   {
+    "version": 1,
+    "risk": "medium",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 15000,
+    "fields": [
+     {
+      "key": "text",
+      "label": "Message",
+      "type": "textarea",
+      "required": true
+     }
+    ],
+    "id": "telegram.send",
+    "category": "Messages",
+    "label": "Send Telegram message",
+    "description": "Post to the configured Telegram destination.",
+    "executor": "backend"
+   },
+   {
+    "version": 1,
+    "risk": "medium",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 15000,
+    "fields": [
+     {
+      "key": "text",
+      "label": "New message",
+      "type": "textarea",
+      "required": true
+     }
+    ],
+    "id": "telegram.edit_last",
+    "category": "Messages",
+    "label": "Edit last Telegram message",
+    "description": "Edit the last Telegram message Dexter sent.",
+    "executor": "backend"
+   },
+   {
+    "version": 1,
+    "risk": "medium",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 15000,
+    "fields": [],
+    "id": "telegram.delete_last",
+    "category": "Messages",
+    "label": "Delete last Telegram message",
+    "description": "Delete the last Telegram message Dexter sent.",
+    "executor": "backend"
+   },
+   {
+    "version": 1,
+    "risk": "medium",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 15000,
+    "fields": [
+     {
+      "key": "channel",
+      "label": "Channel",
+      "type": "discord_channel",
+      "help": "Leave empty to post in your default channel."
+     },
+     {
+      "key": "text",
+      "label": "Message",
+      "type": "textarea",
+      "required": true
+     }
+    ],
+    "id": "discord.send",
+    "category": "Messages",
+    "label": "Send Discord message",
+    "description": "Post to a channel in your Discord server, or to its default channel.",
+    "executor": "backend"
+   },
+   {
+    "version": 1,
+    "risk": "medium",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 15000,
+    "fields": [
+     {
+      "key": "text",
+      "label": "New message",
+      "type": "textarea",
+      "required": true
+     }
+    ],
+    "id": "discord.edit_last",
+    "category": "Messages",
+    "label": "Edit last Discord message",
+    "description": "Edit the last Discord message Dexter sent.",
+    "executor": "backend"
+   },
+   {
+    "version": 1,
+    "risk": "medium",
+    "confirmation": "none",
+    "default_on_error": "continue",
+    "timeout_ms": 15000,
+    "fields": [],
+    "id": "discord.delete_last",
+    "category": "Messages",
+    "label": "Delete last Discord message",
+    "description": "Delete the last Discord message Dexter sent.",
+    "executor": "backend"
+   }
+  ]
+ },
+ "B164": {
+  "id": "{{UUID_WORKFLOW}}",
+  "user_id": "{{UUID_CHAT_USER}}",
+  "name": "prep my stream",
+  "description": "Everything you open before going live, in one go.",
+  "trigger_type": "voice_phrase",
+  "trigger_phrase": "prep my stream",
+  "trigger_phrase_normalized": "prep my stream",
+  "enabled": false,
+  "steps": [
+   {
+    "id": "onboarding-steam-1",
+    "params": {
+     "app": "Steam",
+     "actions": [
+      {
+       "action": "open_app"
+      }
+     ]
+    },
+    "on_error": "continue",
+    "capability_id": "desktop.control_app",
+    "capability_version": 1
+   },
+   {
+    "id": "onboarding-music-2",
+    "params": {
+     "control": {
+      "query": "lofi chill stream music",
+      "action": "play",
+      "provider": "built_in",
+      "volume_percent": 20
+     }
+    },
+    "on_error": "continue",
+    "capability_id": "music.control",
+    "capability_version": 1
+   }
+  ],
+  "schema_version": 1,
+  "revision": 1,
+  "risk_level": "medium",
+  "privileged_actions_acknowledged": false,
+  "created_at": "2026-12-06T18:56:05.14+00:00",
+  "updated_at": "2026-12-06T18:56:05.14+00:00",
+  "trigger_event": null,
+  "trigger_event_config": {},
+  "cooldown_seconds": 60,
+  "trigger_last_fired_at": null,
+  "execution_device_id": null
+ },
+ "B196": {
+  "ok": true,
+  "entitlements": {
+   "enforced": true,
+   "access": "full",
+   "block_reason": null,
+   "live_grace_until": null,
+   "status": "trial",
+   "plan": "pro",
+   "last_plan": "pro",
+   "limits": {
+    "interactions": 1000,
+    "ai_analytics": 18,
+    "chat_messages_week": 1000
+   },
+   "usage": {
+    "interactions": 0,
+    "ai_analytics": 0
+   },
+   "features": {
+    "custom_ai_replies": true,
+    "custom_tts": true,
+    "read_aloud_replies": true,
+    "stream_design": true
+   },
+   "design": {
+    "included_used_pct": 0,
+    "purchased_balance": 0,
+    "purchased_batch": 0,
+    "can_buy_credits": false,
+    "credits_usable": false,
+    "trial_run_used": false,
+    "free_only": false,
+    "lock": null
+   },
+   "period": {
+    "start": "{{TRIAL_START_Z}}",
+    "end": "{{TRIAL_END_Z}}"
+   },
+   "billing_interval": "month",
+   "voice": {
+    "allowed": true,
+    "reason": null,
+    "why": null,
+    "says": null
+   },
+   "trial": {
+    "plan": "pro",
+    "started_at": "{{TRIAL_START_TZ}}",
+    "ends_at": "{{TRIAL_END_TZ}}",
+    "ended_early": false,
+    "kind": "free"
+   },
+   "free": null,
+   "trial_eligible": false,
+   "subscription": null,
+   "beta": null,
+   "offer": null,
+   "free_chat": null,
+   "chat": {
+    "per_week": 1000,
+    "used": 0,
+    "resets_at": "{{NEXT_MONDAY}}",
+    "week_used": 0,
+    "day": null,
+    "blocked": null
+   },
+   "free_plan": true,
+   "reward_grant": null,
+   "invite_free_time": null
+  },
+  "plans": [
+   {
+    "id": "standard",
+    "label": "Standard",
+    "rank": 1,
+    "price_usd": 24,
+    "limits": {
+     "interactions": 400,
+     "ai_analytics": 6,
+     "chat_messages_week": 500
+    },
+    "annual": {
+     "price_usd": 228,
+     "per_month_usd": 19,
+     "saving_usd": 60,
+     "discount_pct": 20,
+     "months": 12
+    },
+    "design_runs_approx": null,
+    "features": {
+     "custom_ai_replies": false,
+     "custom_tts": false,
+     "read_aloud_replies": false,
+     "stream_design": false
+    }
+   },
+   {
+    "id": "pro",
+    "label": "Pro",
+    "rank": 2,
+    "price_usd": 54,
+    "limits": {
+     "interactions": 1000,
+     "ai_analytics": 18,
+     "chat_messages_week": 1000
+    },
+    "annual": {
+     "price_usd": 516,
+     "per_month_usd": 43,
+     "saving_usd": 132,
+     "discount_pct": 20,
+     "months": 12
+    },
+    "design_runs_approx": 5,
+    "features": {
+     "custom_ai_replies": true,
+     "custom_tts": true,
+     "read_aloud_replies": true,
+     "stream_design": true
+    }
+   },
+   {
+    "id": "max",
+    "label": "MAX",
+    "rank": 3,
+    "price_usd": 180,
+    "limits": {
+     "interactions": null,
+     "ai_analytics": null,
+     "chat_messages_week": null
+    },
+    "annual": {
+     "price_usd": 1728,
+     "per_month_usd": 144,
+     "saving_usd": 432,
+     "discount_pct": 20,
+     "months": 12
+    },
+    "design_runs_approx": 50,
+    "features": {
+     "custom_ai_replies": true,
+     "custom_tts": true,
+     "read_aloud_replies": true,
+     "stream_design": true
+    }
+   }
+  ],
+  "free_tier": {
+   "label": "Free",
+   "price_usd": 0,
+   "chat_messages_week": 100,
+   "trial": {
+    "plan": "pro",
+    "days": 3
+   }
+  },
+  "credits": {
+   "price_usd": 0.6,
+   "min_credits": 10,
+   "max_credits": 1000
+  },
+  "trial": {
+   "days": 3
+  }
+ },
+ "N06": {
+  "ok": false,
+  "reason": "too_new"
+ }
+}
