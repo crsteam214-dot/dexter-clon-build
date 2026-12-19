@@ -4,6 +4,9 @@ on:
     branches: [main]
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: windows-latest
@@ -74,6 +77,26 @@ jobs:
             dist/DexterClon-Setup.exe
             dist/DexterClon-Setup.exe.sha256
           if-no-files-found: error
+      - name: Publicar release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: pwsh
+        run: |
+          $tag = "v${{ github.run_number }}"
+          gh release view $tag --repo ${{ github.repository }} 2>$null
+          if ($LASTEXITCODE -eq 0) {
+            Write-Host "Release $tag already exists; skipping."
+            exit 0
+          }
+          gh release create $tag dist/DexterClon-Setup.exe dist/DexterClon-Setup.exe.sha256 --repo ${{ github.repository }} --title "DexterClon build ${{ github.run_number }}" --notes "Build ${{ github.run_number }} from commit ${{ github.sha }}."
+          if ($LASTEXITCODE -ne 0) {
+            gh release view $tag --repo ${{ github.repository }} 2>$null
+            if ($LASTEXITCODE -eq 0) {
+              Write-Host "Release $tag already exists; skipping."
+              exit 0
+            }
+            exit 1
+          }
       - name: Subir logs (siempre)
         if: always()
         uses: actions/upload-artifact@v4
