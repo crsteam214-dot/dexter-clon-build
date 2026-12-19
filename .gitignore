@@ -1,0 +1,11 @@
+work/
+dist/
+*.db
+*.log
+*.err
+__pycache__/
+.env
+.env.*
+!.env.example
+*.asar
+*.exe
