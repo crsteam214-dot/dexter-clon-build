@@ -1,0 +1,188 @@
+{
+ "B04": {
+  "ok": true,
+  "progress": {
+   "user_id": "{{UUID_USER}}",
+   "current_step": "complete",
+   "begin_status": "completed",
+   "welcome_status": "completed",
+   "twitch_status": "skipped",
+   "obs_status": "skipped",
+   "behavior_status": "completed",
+   "socials_status": "skipped",
+   "notifications_status": "skipped",
+   "ready_status": "completed",
+   "discord_status": "skipped",
+   "telegram_status": "skipped",
+   "started_at": "2026-12-06T18:54:52.439+00:00",
+   "completed_at": "2026-12-06T18:58:55.409+00:00",
+   "begin_completed_at": "2026-12-06T18:55:30.391+00:00",
+   "begin_skipped_at": null,
+   "welcome_completed_at": "2026-12-06T18:55:30.762+00:00",
+   "welcome_skipped_at": null,
+   "twitch_completed_at": null,
+   "twitch_skipped_at": "2026-12-06T18:55:33.729+00:00",
+   "obs_completed_at": null,
+   "obs_skipped_at": "2026-12-06T18:55:33.733+00:00",
+   "behavior_completed_at": "2026-12-06T18:56:04.113+00:00",
+   "behavior_skipped_at": null,
+   "socials_completed_at": null,
+   "socials_skipped_at": "2026-12-06T18:55:33.734+00:00",
+   "discord_completed_at": null,
+   "discord_skipped_at": "2026-12-06T18:55:33.733+00:00",
+   "telegram_completed_at": null,
+   "telegram_skipped_at": "2026-12-06T18:55:33.735+00:00",
+   "notifications_completed_at": null,
+   "notifications_skipped_at": "2026-12-06T18:58:54.749+00:00",
+   "ready_completed_at": "2026-12-06T18:58:55.409+00:00",
+   "ready_skipped_at": null,
+   "updated_at": "2026-12-06T18:58:55.409+00:00",
+   "interaction_completed_at": null,
+   "interaction_skipped_at": null,
+   "interaction_status": "pending",
+   "state": {
+    "moment": "plan",
+    "answers": {
+     "lang": "en",
+     "name": "",
+     "promote": [],
+     "streams": "yes",
+     "uses_obs": "no",
+     "found_via": "",
+     "platforms": [],
+     "categories": []
+    },
+    "created": {
+     "skipped": [
+      "connect",
+      "design",
+      "routine"
+     ],
+     "voice_try": {
+      "v": 1,
+      "ab": "tests",
+      "can": true,
+      "why": null
+     },
+     "name_saved": "",
+     "workflow_prep": "{{UUID_WORKFLOW}}",
+     "routine_scene_bound": false,
+     "routine_scene_fallback": false
+    },
+    "moment_at": "2026-12-06T18:56:28.401Z"
+   }
+  },
+  "resume_step": "ready"
+ },
+ "B112": {
+  "ok": true,
+  "prep": {
+   "twitch": "not_connected",
+   "kick": "not_connected",
+   "title": null,
+   "category": null,
+   "tags": null,
+   "sameTitleStreak": 0,
+   "discord": false,
+   "telegram": false,
+   "goingLivePost": false,
+   "timers": 0,
+   "dexterMod": {
+    "on": false,
+    "rules": 0
+   },
+   "recipe": [],
+   "suggestion": null,
+   "usual": null,
+   "rules": {},
+   "announcedLately": false,
+   "soon": false
+  }
+ },
+ "VIEW": {
+  "classification": {
+   "flow": "kick_not_connected",
+   "streams": "yes",
+   "platform": "kick",
+   "twitchConnected": false,
+   "platformConnected": false,
+   "streamPlatforms": [],
+   "software": "obs_connected",
+   "size": "unknown",
+   "flags": [
+    "kick_not_connected"
+   ]
+  },
+  "intro_open": true,
+  "intro": {
+   "status": "not_started",
+   "offers": 1,
+   "last_offer_at": "2026-12-06T19:16:40.939Z",
+   "finished_at": null,
+   "touched_at": "2026-12-06T19:16:40.939Z"
+  },
+  "answers": {},
+  "goal": null,
+  "questions": [
+   {
+    "id": "33333333-3333-4333-8333-333333333331",
+    "field": "kick_why",
+    "topic": "Why Kick isn't connected yet. No blame. Then say what connecting unlocks and offer to open it.",
+    "guess": null
+   },
+   {
+    "id": "33333333-3333-4333-8333-333333333332",
+    "field": "goal",
+    "topic": "What they want from streaming: growth, more chat engagement, consistency, money, a community, clips, getting better at the game, or just having fun.",
+    "guess": null
+   },
+   {
+    "id": "33333333-3333-4333-8333-333333333333",
+    "field": "schedule",
+    "topic": "When they usually stream: which days and what time.",
+    "guess": null
+   },
+   {
+    "id": "33333333-3333-4333-8333-333333333334",
+    "field": "format",
+    "topic": "What their streams are like: the game or content, and the style (competitive, chill, just chatting, creative, IRL).",
+    "guess": null
+   },
+   {
+    "id": "33333333-3333-4333-8333-333333333335",
+    "field": "help_wanted",
+    "topic": "What they'd most like Dexter to help with: setup, design, chat, growing, the tech, or running the stream.",
+    "guess": null
+   },
+   {
+    "id": "33333333-3333-4333-8333-333333333336",
+    "field": "vibe",
+    "topic": "What happens on their streams: lots of chat, giveaways, collabs, music, or heads-down gameplay.",
+    "guess": null
+   }
+  ],
+  "plays": [
+   {
+    "id": "44444444-4444-4444-8444-444444444444",
+    "priority": 100,
+    "noticed": "Kick isn't connected to Dexter.",
+    "offer": "Say what connecting unlocks (seeing chat, thanking followers, setting the title and category) and offer to open the connection page with open_app_page."
+   }
+  ],
+  "findings": [],
+  "plan": {
+   "at": "2026-12-06T20:16:57.410Z",
+   "mode": "daily",
+   "focus": null,
+   "today": "Connect Kick so titles, chat and thanks become possible on the next stream.",
+   "prep": []
+  },
+  "preparing": false,
+  "launch_moment": null,
+  "slots": [],
+  "schedule": null,
+  "followers": null,
+  "scanned_at": null
+ },
+ "B70": "- Reading chat aloud: off.\n- Chat replies: off.\n- No Twitch or Kick account connected. A Twitch or Kick connection only covers that platform's own features: on both, chat, title and category, polls, giveaways, moderation, analytics. OBS (scenes, sources, audio, going live, recording) runs on this PC with its own stream settings and never needs it, even when the request mentions Twitch or Kick."
+}
